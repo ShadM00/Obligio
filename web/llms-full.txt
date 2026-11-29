@@ -1,6 +1,6 @@
 # Obligio: full text of the public guides, tools and state pages
 
-Generated 2026-11-26 from https://obligio.com. Each state section names its official source and the date it was read.
+Generated 2026-11-30 from https://obligio.com. Each state section names its official source and the date it was read.
 
 ---
 
@@ -3262,7 +3262,7 @@ The calculator does date arithmetic only. It does not know your deadline; the is
 ---
 
 URL: https://obligio.com/guides/
-Updated: 2026-11-26
+Updated: 2026-11-30
 
 Business License and Compliance Guides for Small Business 
 
@@ -3301,6 +3301,8 @@ Practical guides for small-business owners on keeping licenses, permits, insuran
  How to renew a business license: find the issuing agency, the renewal window, what to send besides the fee, and how early to start. Printable checklist. 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Set license renewal reminders in Google Calendar: the two-event setup, its 4-week and 5-reminder limits, a dated example, and when a tracker fits better. 
+ Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Registered agent alerts track state filings like the annual report. What they miss (licenses, insurance, bonds), two services checked, and a coverage map. 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  A small business compliance calendar for the year: federal filing dates by entity type and headcount, with sources, and a yearly template to copy. 
  What happens if a business license expires, and what to do today 
@@ -3466,6 +3468,7 @@ If you want these dates on your phone, Obligio is free for your first three obli
  How to check if a business license is valid, and what to read on the result 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
+ Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -3652,6 +3655,7 @@ If you would rather keep the rows and reminders on your phone, Obligio is free f
  How to check if a business license is valid, and what to read on the result 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
+ Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -3836,6 +3840,7 @@ If you want the renewal dates on your phone with an overdue view, Obligio is fre
  How to check if a business license is valid, and what to read on the result 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
+ Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -3992,6 +3997,7 @@ If a phone tracker suits your list, Obligio is free for your first three obligat
  How to check if a business license is valid, and what to read on the result 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
+ Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -4189,6 +4195,7 @@ If you would rather have the reminders on your phone than in a script, Obligio i
  How to check if a business license is valid, and what to read on the result 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
+ Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -4363,6 +4370,7 @@ If a phone tracker suits you, Obligio is free for your first three obligations: 
  How to check if a business license is valid, and what to read on the result 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
+ Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -4553,6 +4561,7 @@ If a phone reminder suits you, Obligio is free for your first three obligations:
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
+ Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -4718,6 +4727,7 @@ If you want the next renewal date on your phone, Obligio is free for your first 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  How to check if a business license is valid, and what to read on the result 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
+ Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -4886,6 +4896,176 @@ If a phone reminder with an overdue view suits you better, Obligio is free for y
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  How to check if a business license is valid, and what to read on the result 
  How to renew a business license: the six steps, and what to have ready 
+ Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Small business compliance calendar: the dates that apply to you, and a yearly template 
+ What happens if a business license expires, and what to do today 
+ What is a certificate of good standing? What it proves, what it costs, and how to order one 
+ Annual report due dates by state 
+ Renewal reminder calculator
+
+---
+
+URL: https://obligio.com/registered-agent-compliance-alerts/
+Updated: 2026-11-30
+
+Registered Agent Compliance Alerts: What They Cover | Obligio 
+
+ Skip to content 
+
+GUIDE 
+
+# Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap
+
+A registered agent's compliance alerts remind you about the filings that keep your company in good standing with the state where it is registered: mainly the annual or biennial report and, in some states, the state entity tax. They do not track your trade licenses, city business license, insurance policies, bonds, permits or federal tax dates, and the law does not ask the agent to. So an alert from your agent covers one or two dates a year. Everything else needs its own reminder, set by you. The table further down lets you sort each of your obligations into "the agent watches this" or "nobody does yet". 
+
+## What the law asks a registered agent to do
+
+The legal job is narrow. Delaware's statute is a clear example. Every registered agent for a corporation must "accept service of process and other communications" and "forward same" to the corporation, and must forward the state's annual report "or an electronic notification of same" ( 8 Del. C. § 132(b)(1) ). 
+
+That is the duty: receive legal papers and state mail, and pass them on. A reminder sent weeks before a deadline, a calendar, a compliance score or filing the report for you are extras the service sells. 
+
+## What two services' alerts cover: checked today
+
+ From each company's own pages, read 30 November 2026 
+
+ Northwest Registered Agent ZenBusiness Worry-Free Compliance 
+
+ Price Registered agent $125 a year ($100 a year per state for five or more states). Annual report filing $100 plus state fees Basic $99, Essential $199, Advanced $299 a year (Advanced also a $99 add-on). Registered agent sold separately at $199 a year 
+
+ Reminders Says it reminds you as an annual or biennial report date approaches Email reminders, a compliance calendar, Google and Apple calendar sync, all plans 
+
+ Files for you Annual report, with the filing service. Registered agent clients are enrolled in it automatically and charged when Northwest files, about 90 days before the state deadline Annual report on all plans; amendments: none, 2 or unlimited by plan 
+
+ Licenses Not listed among the reminders The calendar page mentions "business licenses", but its monitoring excludes "professional, occupational, or business-specific licensing and permitting requirements" 
+
+ Taxes Not listed "Does not cover tax filings" 
+
+ Penalty cover Promises on-time filing of the annual report with the filing service; no fine refund is stated on the pages read Advanced only: pays a state fine caused by a missed covered filing (annual reports and amendments), not if you failed to act 
+
+Read on the vendors' own pages listed under Sources. Prices and terms change; the vendor's page is the authority on the day you buy. 
+
+Both are reasonable choices if what you need is the state report filed on time without thinking about it. Northwest's automatic enrolment is worth knowing: if you would rather file yourself, say so, or you will be charged about 90 days before the deadline. If your business holds licenses, both still leave those dates to you. 
+
+## What the alerts leave to you
+
+An agent knows your entity, not your trade. It cannot remind you about a license, policy or bond it has never seen. Mark each line that applies to you. 
+
+ Who sends the reminder for each kind of obligation 
+
+ Obligation Registered agent alert? Who else reminds you 
+
+ State annual or biennial report Yes, usually the core of the service The state, sometimes; through the agent in Delaware 
+
+ State entity tax (for example Delaware's LLC tax) Often, as a deadline; payment is yours The state's own notice 
+
+ Registering in another state (foreign qualification) Only for states where you hired them Nobody, until you register 
+
+ State trade or professional license No The licensing board, if your mailing address is current 
+
+ City or county business license or tax certificate No The city, sometimes 
+
+ Insurance policies (liability, workers' comp, vehicle) No Your broker or insurer 
+
+ Surety or license bond No The surety company, sometimes 
+
+ Health, fire or other permits and inspections No The issuing department, sometimes 
+
+ Federal and state tax returns and payroll deposits No Your accountant or payroll provider 
+
+ Staff certifications and training No Nobody 
+
+Every "No" line needs a date in a tracker of your own: a spreadsheet, a calendar or an app. Our guides to a business license renewal tracker and the small business compliance calendar show what to record for each. 
+
+## Worked example: a Delaware LLC with a trade license
+
+A two-person LLC formed in Delaware does electrical work in its home state. It hires a registered agent for Delaware and turns on the agent's alerts. Here is what those alerts do and do not cover in 2027. 
+
+ Delaware LLC tax, due 1 June 2027. Delaware LLCs file no annual report but pay a $400 annual tax on or before 1 June. Miss it and the penalty is $200 plus 1.5% interest a month on the tax and penalty ( Delaware Division of Corporations ). The agent's alert covers this date. The owners still set one reminder of their own for 15 May, in case the alert email goes to spam. 
+
+ Registration in the home state. Working outside Delaware usually means registering there as a foreign LLC, with that state's own report. It is covered only if the same agent was hired for that state too. 
+
+ The electrical license, the city business license, the liability policy and the bond. None of these appear in the agent's alerts. Each gets a due date from its own document and reminders set by the owners. Our contractor license renewal guide sets out a reminder plan for exactly this bundle. 
+
+The result: of six dated obligations, the agent watches one, or two with the home-state registration. The other four are the owners' to track. 
+
+### Coverage map: print and fill
+
+Registered agent ______________ states ______________ alerts on? ____ 
+
+Does the agent file the report, or only remind? ______ Charged when? ______ 
+
+Alert email goes to ______________ (checked, not in spam) 
+
+State report due ___ / ___ / ______ my own reminder ___ / ___ / ______ 
+
+State entity tax due ___ / ___ / ______ my own reminder ___ / ___ / ______ 
+
+Trade license ______________ expires ___ / ___ / ______ reminder set 
+
+City or county license ______________ expires ___ / ___ / ______ reminder set 
+
+Insurance policy ______________ renews ___ / ___ / ______ reminder set 
+
+Bond ______________ renews ___ / ___ / ______ reminder set 
+
+Permits, inspections, certifications ______________ reminder set 
+
+## Which to use: a decision rule
+
+ The entity is registered in several states and you never want to touch a state report: pay the agent's filing service. That is the job it does well, and multi-state reports are where dates get lost. 
+
+ One state, a simple report, and you are happy to file: turn on the agent's alerts if they are free, file the report yourself, and put the date in your own tracker too. 
+
+ Your business holds any license, policy, bond or permit: you need your own tracker whatever the agent does, because none of those dates reach the agent. 
+
+ Unsure what a service covers: ask it in writing, "Which of my licenses and filings will you remind me about, and how far ahead?" A clear list of names is the answer you want. 
+
+## When this page does not apply
+
+ You are a sole proprietor with no state filing. You may not have a registered agent at all; start with how to renew a business license . 
+
+ A report date has already passed. Check your state's late rules in annual report due dates by state , and see what a certificate of good standing is if someone is asking for proof. 
+
+ Your company is Australian. ASIC, not a registered agent, sends the annual statement; see the ASIC annual review date . 
+
+ You received a lawsuit or a state notice you do not understand. Speak to a business attorney. Delaware also warns to treat as suspicious any mail about taxes or reports that does not come from the state or your Delaware registered agent. 
+
+## Questions
+
+ Is a registered agent required to send compliance alerts? 
+Not as a general rule. Delaware's statute, for example, requires an agent to accept and forward service of process and other communications, and to forward the state's annual report notice; deadline reminders beyond that are a feature the service chooses to sell. Read your agent's terms to see what it promises. 
+ Do registered agent alerts cover business license renewals? 
+Usually not. The alerts are built around the filings that keep the entity in good standing with the state, such as the annual report and state entity tax. ZenBusiness's calendar mentions business licenses, but the same page excludes professional, occupational and business-specific licensing from its monitoring. Ask the provider in writing which of your licenses it tracks. 
+ If my registered agent files my annual report, do I still need my own reminders? 
+Yes, for everything else: trade and city licenses, insurance policies, bonds, permits and federal tax dates. Keep one reminder of your own for the state filing too, so a card that fails or an email that goes to spam does not cost you good standing. 
+
+## Sources
+
+ Delaware Code, Title 8, § 132: Registered agent in State 
+
+ Delaware Division of Corporations: LLC/LP/GP Franchise Tax Instructions 
+
+ Northwest Registered Agent: Registered Agent Service 
+
+ Northwest Registered Agent: Annual Report Filing 
+
+ ZenBusiness: Worry-Free Compliance 
+
+All sources were read on 30 November 2026. This page is organizational guidance, not legal advice. 
+
+For the "No" lines in the table, Obligio keeps licenses, policies, bonds and filing dates in one list on your phone and reminds you 30, 14, 7 and 1 days before each. It is free for your first three obligations; it does not file anything or act as a registered agent, and you enter the dates yourself: download on the App Store or get it on Google Play . Questions about the app go to support . 
+
+## Related
+
+ ASIC annual review date: how to find it, and every deadline that follows it 
+ Business license renewal tracker: what to record, when to set reminders 
+ Home-based business license requirements: a checklist in the order to do it, and what renews 
+ Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
+ Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
+ Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
+ How to check if a business license is valid, and what to read on the result 
+ How to renew a business license: the six steps, and what to have ready 
+ License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -5079,6 +5259,7 @@ If you would rather keep the calendar and its reminders on your phone, Obligio i
  How to check if a business license is valid, and what to read on the result 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
+ Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
  Annual report due dates by state 
@@ -5229,6 +5410,7 @@ If you want the reminders and the record on your phone, Obligio is free for your
  How to check if a business license is valid, and what to read on the result 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
+ Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
  Annual report due dates by state 
@@ -5403,6 +5585,7 @@ Good standing is lost mostly by missing a once-a-year filing. If you want annual
  How to check if a business license is valid, and what to read on the result 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
+ Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  Annual report due dates by state 
