@@ -59,6 +59,26 @@ def play(campaign: str) -> str:
             f"%26utm_campaign%3D{campaign}")
 
 
+# App Store Connect > Analytics > Acquisition > Campaigns: the pt= value of any generated
+# campaign link (the Royal Nation team's provider token). App Analytics counts a campaign
+# only when the link has both pt and ct; ct is capped at 40 characters.
+APPLE_PROVIDER_TOKEN = "128033221"
+
+
+def apple(campaign: str) -> str:
+    return (f"https://apps.apple.com/app/apple-store/id6808265621"
+            f"?pt={APPLE_PROVIDER_TOKEN}&ct={campaign[:40]}&mt=8")
+
+
+def tag_store_links(h: str, campaign: str) -> str:
+    """Give a hand-written page's plain store links its own campaign, so App Analytics and
+    Play Console can say which page sent an install. Only href values are touched (the
+    structured data keeps the plain listing URLs), and a tagged link no longer matches, so
+    running the build again changes nothing."""
+    return (h.replace(f'href="{APPLE}"', f'href="{apple(campaign)}"')
+             .replace(f'href="{PLAY}"', f'href="{play(campaign)}"'))
+
+
 def ld(data: dict) -> str:
     text = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
     return f'<script type="application/ld+json">{text}</script>'
@@ -148,7 +168,7 @@ def article_ld(*, headline: str, desc: str, path: str, published: str, modified:
 
 def app_cta(campaign: str) -> str:
     return (f'<p>Obligio keeps dates like this on your phone with reminders 30, 14, 7 and 1 days before. '
-            f'It is free for your first three obligations: <a href="{APPLE}">download on the App Store</a> '
+            f'It is free for your first three obligations: <a href="{apple(campaign)}">download on the App Store</a> '
             f'or <a href="{play(campaign)}">get it on Google Play</a>.</p>')
 
 
@@ -501,6 +521,7 @@ def patch_guide(g: dict, gs: list[dict]) -> None:
                + '<li><a href="/annual-report-due-dates/">Annual report due dates by state</a></li>'
                '<li><a href="/renewal-reminder-calculator/">Renewal reminder calculator</a></li></ul>')
     h = between(h, "related", related, r"</main>")
+    h = tag_store_links(h, g["path"].strip("/"))
     g["file"].write_text(h)
 
 
@@ -517,6 +538,13 @@ def patch_home(states: list[dict]) -> None:
              '<p>Renewals, lookups, compliance calendars and what happens when a license lapses.</p></article>'
              '</div></section>')
     h = between(h, "resources", block, r'<section id="plans"')
+    # Every state page one click from the home page, so crawlers reach them without the hub.
+    by_state = ('<section class="feature-section states"><div class="section-heading"><p class="kicker">BY STATE'
+                '</p><h2>Annual report due dates</h2><p>'
+                + " · ".join(f'<a href="/annual-report-due-dates/{s["slug"]}/">{e(s["state"])}</a>' for s in states)
+                + '</p></div></section>')
+    h = between(h, "states", by_state, r'<section id="plans"')
+    h = tag_store_links(h, "home")
     f.write_text(h)
 
 
@@ -536,6 +564,7 @@ def patch_legal() -> None:
              "description": desc, "publisher": {"@id": ORG_ID}, "inLanguage": "en-US"},
             breadcrumb_ld([("Home", "/"), (label, f"/{name}")])]}
         h = between(h, "page-ld", ld(data), r"</head>")
+        h = tag_store_links(h, name)
         f.write_text(h)
 
 
