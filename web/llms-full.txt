@@ -1,6 +1,6 @@
 # Obligio: full text of the public guides, tools and state pages
 
-Generated 2026-12-01 from https://obligio.com. Each state section names its official source and the date it was read.
+Generated 2026-12-02 from https://obligio.com. Each state section names its official source and the date it was read.
 
 ---
 
@@ -3262,7 +3262,7 @@ The calculator does date arithmetic only. It does not know your deadline; the is
 ---
 
 URL: https://obligio.com/guides/
-Updated: 2026-11-30
+Updated: 2026-12-02
 
 Business License and Compliance Guides for Small Business 
 
@@ -3289,6 +3289,8 @@ Practical guides for small-business owners on keeping licenses, permits, insuran
  How to track business license renewals: what to record, how far ahead to set reminders, what commonly expires, and a tracker template you can copy. 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
  Home-based business license requirements in order: zoning, city license, seller's permit, DBA, EIN, insurance, with three city rule sets and a printable list. 
+ First employee compliance checklist: what to do before day one, in week one, and every year after 
+ First employee checklist: EIN, state registration, workers' comp, posters, I-9, W-4, new hire report and payroll dates, with sources and a dated example. 
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance software for small business, sorted by job: license trackers, registered agents, payroll, SOC 2. Prices, and when a spreadsheet is enough. 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
@@ -3462,6 +3464,7 @@ If you want these dates on your phone, Obligio is free for your first three obli
 
  Business license renewal tracker: what to record, when to set reminders 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
+ First employee compliance checklist: what to do before day one, in week one, and every year after 
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
@@ -3649,6 +3652,7 @@ If you would rather keep the rows and reminders on your phone, Obligio is free f
 
  ASIC annual review date: how to find it, and every deadline that follows it 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
+ First employee compliance checklist: what to do before day one, in week one, and every year after 
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
@@ -3834,6 +3838,179 @@ If you want the renewal dates on your phone with an overdue view, Obligio is fre
 
  ASIC annual review date: how to find it, and every deadline that follows it 
  Business license renewal tracker: what to record, when to set reminders 
+ First employee compliance checklist: what to do before day one, in week one, and every year after 
+ Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
+ Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
+ Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
+ How to check if a business license is valid, and what to read on the result 
+ How to renew a business license: the six steps, and what to have ready 
+ License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
+ Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Small business compliance calendar: the dates that apply to you, and a yearly template 
+ What happens if a business license expires, and what to do today 
+ What is a certificate of good standing? What it proves, what it costs, and how to order one 
+ Annual report due dates by state 
+ Renewal reminder calculator
+
+---
+
+URL: https://obligio.com/compliance-checklist-for-new-employer/
+Updated: 2026-12-02
+
+First Employee Compliance Checklist, With Dates | Obligio 
+
+ Skip to content 
+
+GUIDE 
+
+# First employee compliance checklist: what to do before day one, in week one, and every year after
+
+Before your first employee starts: get an EIN, register with your state for income tax withholding and unemployment insurance, put workers' compensation cover in place if your state requires it, and put up the required posters. On or before day one, the employee fills in Form W-4 and Section 1 of Form I-9. Within three business days you complete Section 2 of the I-9. Within 20 days (sooner in some states) you report the new hire to your state. After that the job becomes dates that repeat: monthly tax deposits, the quarterly Form 941, and the yearly Form 940 and W-2s. The table puts each step in order with its source; the example puts 2027 dates on it. 
+
+## The checklist in order
+
+ Federal steps with their official source; state steps vary, so the California rule is shown as one example 
+
+ When Step The rule, and where it comes from 
+
+ Before hiring Get an Employer Identification Number (EIN) Free from the IRS . A new employer that says it has a federal tax obligation is pre-enrolled in EFTPS, the IRS deposit system ( Publication 15 ) 
+
+ Before the first payday Register with the state for withholding and unemployment insurance California: register with the EDD within 15 days of paying more than $100 in wages in a calendar quarter ( EDD, Step 1 ). Other states set their own trigger; your state labor or revenue department says which 
+
+ Before day one Workers' compensation insurance A state rule, not a federal one. California requires it "even if they have only one employee" ( California DIR ); in Texas private employers can choose, and it "is not required in most cases" ( Texas Department of Insurance ) 
+
+ Before day one Workplace posters The federal minimum wage poster applies to every employer with an employee covered by the Fair Labor Standards Act; the OSHA poster to private employers; the FMLA poster only from 50 employees ( DOL workplace posters ). States add their own, for example California's list 
+
+ Day one, at the latest Employee completes Section 1 of Form I-9 and gives you Form W-4 Section 1 is due "no later than their first day of employment" ( USCIS I-9 Central ). With no W-4, you withhold as if the employee is single ( IRS, Hiring employees ) 
+
+ Within 3 business days of the first day You complete Section 2 of Form I-9 "If your employee began work for pay on Monday, you must complete Section 2 by Thursday of that week" (USCIS). Keep the form; never mail it to USCIS 
+
+ Within 20 days of the first day Report the new hire to your state Federal law sets 20 days; "some states require it sooner" ( HHS Office of Child Support Services ). California: 20 calendar days, form DE 34 ( EDD ) 
+
+ 15th of each following month Deposit federal payroll taxes A new business is a monthly depositor for its first calendar year: tax on wages paid in a month is deposited by the 15th of the next month (Publication 15) 
+
+ 30 April, 31 July, 31 October, 31 January File Form 941 Quarterly: due the last day of the month after the quarter ends (Publication 15) 
+
+ 31 January Give each employee a W-2; file W-2s and W-3 with the SSA; file Form 940 Form 940 (federal unemployment tax) applies once you pay $1,500 in wages in a quarter or have an employee in 20 or more weeks of the year (Publication 15) 
+
+Read on the official pages listed under Sources on 2 December 2026. Your state's own pages are the authority for the state rows. 
+
+## The parts first-time employers most often miss
+
+### The new hire report is separate from payroll registration
+
+Registering with the state's tax agency does not report the person. The new hire report is its own filing, made per employee. It needs seven items: the employee's name, address and Social Security number, the date of hire, and your name, address and EIN (HHS). 
+
+### "Date of hire" means the first day of paid work
+
+Both the I-9 and the new hire clocks start on the first day of paid work, not the day the offer was accepted. Section 1 may be filled in earlier; Section 2 still runs from the first paid day. 
+
+### The records have their own clock
+
+Keep each Form I-9 for three years after the date of hire, or one year after employment ends, whichever is later ( USCIS Handbook for Employers, M-274, section 10 ). Keep employment tax records for at least four years (Publication 15). 
+
+## Worked example: a California bakery's first hire, starting 11 January 2027
+
+A sole-owner bakery in California hires one counter assistant. The first paid day is Monday 11 January 2027, payday is every second Friday, and the first payday is 22 January. 
+
+ Before 11 January: EIN in hand; workers' compensation policy bound (California requires it from the first employee); federal and California posters up in the back room. 
+
+ Monday 11 January: the assistant completes I-9 Section 1 and a W-4. 
+
+ Thursday 14 January: the owner examines the documents and completes I-9 Section 2. 
+
+ By 6 February: EDD employer registration, 15 days after the 22 January payday that takes wages for the quarter over $100. Registering before the first payday is simpler. 
+
+ By 31 January: new hire report (DE 34), 20 calendar days from 11 January. 31 January 2027 is a Sunday, so file it by Friday 29 January. 
+
+ By 16 February: deposit the federal tax on January's wages. The 15th is Monday 15 February, Washington's Birthday, a federal legal holiday , so the next business day counts. 
+
+ Friday 30 April: first Form 941, for January to March. 
+
+ Monday 31 January 2028: W-2 to the employee, W-2 and W-3 to the SSA, Form 940 for 2027. 
+
+Of these, the deposits, the 941s, the 940 and the W-2s come back every year the bakery has staff. 
+
+### First employee record: print and fill
+
+EIN ______________ EFTPS enrolled? ____ 
+
+State withholding / unemployment account no. ______________ registered on ___ / ___ / ______ 
+
+Workers' comp insurer ______________ policy no. ______________ renews ___ / ___ / ______ 
+
+Posters up: federal ____ state ____ checked on ___ / ___ / ______ 
+
+Employee ______________ first paid day ___ / ___ / ______ 
+
+I-9 Section 1 on day one ____ Section 2 by ___ / ___ / ______ (3 business days) 
+
+W-4 received ____ state withholding form, if your state has one ____ 
+
+New hire report due ___ / ___ / ______ sent ___ / ___ / ______ confirmation ______ 
+
+Payroll deposits: 15th of each month, first one ___ / ___ / ______ 
+
+Form 941 due 30 Apr ____ 31 Jul ____ 31 Oct ____ 31 Jan ____ 
+
+W-2, W-3 and Form 940 due 31 January ______ 
+
+## Do it yourself, or use a payroll service: a decision rule
+
+ One employee, a fixed wage, and you are comfortable with EFTPS: doing it yourself is realistic. The recurring work is one deposit a month, four 941s and one W-2 a year. 
+
+ Hourly pay with overtime, tips, or staff in more than one state: a payroll service usually costs less than the time and the risk of a wrong calculation. Ask in writing which filings it makes and which stay yours. 
+
+ Either way: the I-9, the posters, workers' compensation and any state or city license stay your job. 
+
+## When this page does not apply
+
+ You are hiring a contractor, not an employee. No I-9, W-4 or payroll deposits, but a 1099-NEC may be due. If you are unsure which the person is, the IRS's contractor or employee guide is the place to start, and an accountant can confirm. 
+
+ You are hiring a nanny or housekeeper for your home. Household employers have different thresholds; see the IRS page on hiring household employees . 
+
+ Your business is in Australia. The steps are different (single touch payroll, superannuation); start with the ATO's hiring and paying workers pages . 
+
+ A deadline has already passed. File late rather than not at all, and ask an accountant about penalties. 
+
+Hiring also tends to pull in other dated obligations. Our small business compliance calendar puts the federal dates on one year, the business license renewal tracker covers what to record for each license and policy, and the home-based business checklist covers the license and zoning steps if staff will work at your home. 
+
+## Questions
+
+ How soon do I report a new hire to the state? 
+Federal law sets 20 days from the first day of paid work, and some states set a shorter period. California's is 20 calendar days. Your state's new hire reporting website shows its own deadline and the information it wants. 
+ Do I need workers' compensation for one employee? 
+It depends on the state. California requires it even for one employee; Texas lets most private employers choose. Check your state workers' compensation agency before the first day of work. 
+
+## Sources
+
+ IRS Publication 15 (2026), Employer's Tax Guide : monthly deposit rule for new employers, business-day rule, Form 941 and 940 due dates, FUTA test, four-year records 
+
+ IRS: Hiring employees 
+
+ USCIS I-9 Central: Completing Section 2 and Completing Section 1 
+
+ USCIS Handbook for Employers (M-274), 10.0 Retaining Form I-9 
+
+ HHS Office of Child Support Services: New Hire Reporting 
+
+ U.S. Department of Labor: Workplace Posters 
+
+ California EDD: Register as an Employer and New Hire Reporting 
+
+ California Division of Workers' Compensation: Employer information 
+
+ Texas Department of Insurance: Employer resources 
+
+All sources were read on 2 December 2026. This page is organizational guidance, not legal or tax advice. 
+
+Once the first-year dates are known, Obligio keeps them, with your licenses, insurance renewals and filings, in one list on your phone and reminds you 30, 14, 7 and 1 days before each. It is free for your first three obligations; it does not run payroll or file anything, and you enter the dates yourself: download on the App Store or get it on Google Play . Questions about the app go to support . 
+
+## Related
+
+ ASIC annual review date: how to find it, and every deadline that follows it 
+ Business license renewal tracker: what to record, when to set reminders 
+ Home-based business license requirements: a checklist in the order to do it, and what renews 
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
@@ -3992,6 +4169,7 @@ If a phone tracker suits your list, Obligio is free for your first three obligat
  ASIC annual review date: how to find it, and every deadline that follows it 
  Business license renewal tracker: what to record, when to set reminders 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
+ First employee compliance checklist: what to do before day one, in week one, and every year after 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  How to check if a business license is valid, and what to read on the result 
@@ -4190,6 +4368,7 @@ If you would rather have the reminders on your phone than in a script, Obligio i
  ASIC annual review date: how to find it, and every deadline that follows it 
  Business license renewal tracker: what to record, when to set reminders 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
+ First employee compliance checklist: what to do before day one, in week one, and every year after 
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  How to check if a business license is valid, and what to read on the result 
@@ -4365,6 +4544,7 @@ If a phone tracker suits you, Obligio is free for your first three obligations: 
  ASIC annual review date: how to find it, and every deadline that follows it 
  Business license renewal tracker: what to record, when to set reminders 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
+ First employee compliance checklist: what to do before day one, in week one, and every year after 
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  How to check if a business license is valid, and what to read on the result 
@@ -4556,6 +4736,7 @@ If a phone reminder suits you, Obligio is free for your first three obligations:
  ASIC annual review date: how to find it, and every deadline that follows it 
  Business license renewal tracker: what to record, when to set reminders 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
+ First employee compliance checklist: what to do before day one, in week one, and every year after 
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
@@ -4722,6 +4903,7 @@ If you want the next renewal date on your phone, Obligio is free for your first 
  ASIC annual review date: how to find it, and every deadline that follows it 
  Business license renewal tracker: what to record, when to set reminders 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
+ First employee compliance checklist: what to do before day one, in week one, and every year after 
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
@@ -4891,6 +5073,7 @@ If a phone reminder with an overdue view suits you better, Obligio is free for y
  ASIC annual review date: how to find it, and every deadline that follows it 
  Business license renewal tracker: what to record, when to set reminders 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
+ First employee compliance checklist: what to do before day one, in week one, and every year after 
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
@@ -5060,6 +5243,7 @@ For the "No" lines in the table, Obligio keeps licenses, policies, bonds and fil
  ASIC annual review date: how to find it, and every deadline that follows it 
  Business license renewal tracker: what to record, when to set reminders 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
+ First employee compliance checklist: what to do before day one, in week one, and every year after 
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
@@ -5253,6 +5437,7 @@ If you would rather keep the calendar and its reminders on your phone, Obligio i
  ASIC annual review date: how to find it, and every deadline that follows it 
  Business license renewal tracker: what to record, when to set reminders 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
+ First employee compliance checklist: what to do before day one, in week one, and every year after 
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
@@ -5404,6 +5589,7 @@ If you want the reminders and the record on your phone, Obligio is free for your
  ASIC annual review date: how to find it, and every deadline that follows it 
  Business license renewal tracker: what to record, when to set reminders 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
+ First employee compliance checklist: what to do before day one, in week one, and every year after 
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
@@ -5579,6 +5765,7 @@ Good standing is lost mostly by missing a once-a-year filing. If you want annual
  ASIC annual review date: how to find it, and every deadline that follows it 
  Business license renewal tracker: what to record, when to set reminders 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
+ First employee compliance checklist: what to do before day one, in week one, and every year after 
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
