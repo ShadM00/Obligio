@@ -1,6 +1,6 @@
 # Obligio: full text of the public guides, tools and state pages
 
-Generated 2026-12-02 from https://obligio.com. Each state section names its official source and the date it was read.
+Generated 2026-12-03 from https://obligio.com. Each state section names its official source and the date it was read.
 
 ---
 
@@ -3262,7 +3262,7 @@ The calculator does date arithmetic only. It does not know your deadline; the is
 ---
 
 URL: https://obligio.com/guides/
-Updated: 2026-12-02
+Updated: 2026-12-03
 
 Business License and Compliance Guides for Small Business 
 
@@ -3299,6 +3299,8 @@ Practical guides for small-business owners on keeping licenses, permits, insuran
  Contractor license renewal in four states: cycles, board notice dates, late fees, and a reminder plan for the license, bond and insurance. Printable card. 
  How to check if a business license is valid, and what to read on the result 
  How to check if a business license is valid: which lookup to use, what Active, Inactive and Delinquent mean, and five checks beyond the status line. 
+ How to reinstate an LLC: what to file first, what it costs, and how long you have 
+ How to reinstate a dissolved, forfeited or suspended LLC: what to file first, fees in Texas, Florida, Delaware and California, time limits, and what the gap means. 
  How to renew a business license: the six steps, and what to have ready 
  How to renew a business license: find the issuing agency, the renewal window, what to send besides the fee, and how early to start. Printable checklist. 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
@@ -3469,6 +3471,7 @@ If you want these dates on your phone, Obligio is free for your first three obli
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  How to check if a business license is valid, and what to read on the result 
+ How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
@@ -3657,6 +3660,7 @@ If you would rather keep the rows and reminders on your phone, Obligio is free f
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  How to check if a business license is valid, and what to read on the result 
+ How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
@@ -3843,6 +3847,7 @@ If you want the renewal dates on your phone with an overdue view, Obligio is fre
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  How to check if a business license is valid, and what to read on the result 
+ How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
@@ -4015,6 +4020,7 @@ Once the first-year dates are known, Obligio keeps them, with your licenses, ins
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  How to check if a business license is valid, and what to read on the result 
+ How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
@@ -4173,6 +4179,7 @@ If a phone tracker suits your list, Obligio is free for your first three obligat
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  How to check if a business license is valid, and what to read on the result 
+ How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
@@ -4372,6 +4379,7 @@ If you would rather have the reminders on your phone than in a script, Obligio i
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  How to check if a business license is valid, and what to read on the result 
+ How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
@@ -4548,6 +4556,7 @@ If a phone tracker suits you, Obligio is free for your first three obligations: 
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  How to check if a business license is valid, and what to read on the result 
+ How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
@@ -4740,6 +4749,198 @@ If a phone reminder suits you, Obligio is free for your first three obligations:
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
+ How to reinstate an LLC: what to file first, what it costs, and how long you have 
+ How to renew a business license: the six steps, and what to have ready 
+ License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
+ Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Small business compliance calendar: the dates that apply to you, and a yearly template 
+ What happens if a business license expires, and what to do today 
+ What is a certificate of good standing? What it proves, what it costs, and how to order one 
+ Annual report due dates by state 
+ Renewal reminder calculator
+
+---
+
+URL: https://obligio.com/how-to-reinstate-a-dissolved-llc/
+Updated: 2026-12-03
+
+How to Reinstate an LLC: Steps, Fees and Time Limits | Obligio 
+
+ Skip to content 
+
+GUIDE 
+
+# How to reinstate an LLC: what to file first, what it costs, and how long you have
+
+To reinstate an LLC the state dissolved, forfeited or suspended, you fix the thing that caused it, then file the state's reinstatement form and pay its fee. In practice that means: look up the entity record to see why, file every missed annual report or tax return, pay the tax, penalties and interest, get a tax clearance if your state needs one, then file the reinstatement (Florida $100, Texas $75, Delaware $220, California a free revivor form, on the states' pages read 3 December 2026). Most states have no hard deadline, but California can cancel a long-suspended LLC for good, and every week dissolved puts your name and your contracts at risk. Once you are reinstated, order a fresh certificate of good standing. 
+
+## First, find out which kind of "inactive" you are
+
+States use different words, and the fix depends on which one you have. The state's business register shows the status and often the missing filing. 
+
+ Administratively dissolved (Florida and many others): usually a missed annual report or registered agent. Florida dissolves on the fourth Friday in September for a report not filed by the third Friday ( Florida Statutes s.605.0714 ). 
+
+ Forfeited (Texas): franchise tax reports or payments not made. The Comptroller must give at least 45 days after mailing a notice of pending forfeiture ( Texas Comptroller ). 
+
+ Canceled (Delaware): the certificate of formation is canceled when the LLC annual tax goes unpaid for 3 years from its due date ( 6 Del. C. s.18-1108 ). 
+
+ Suspended (California): by the Franchise Tax Board, the Secretary of State or both, for unfiled returns, unpaid tax or a missing Statement of Information ( FTB: My business is suspended ). 
+
+ Voluntarily dissolved : a different filing. Texas uses a Certificate of Reinstatement after voluntary termination (Form 811, $15) and Florida lists Articles of Revocation of Dissolution ($100). 
+
+## The order that works in every state
+
+ Stop signing in the LLC's name until you are reinstated. 
+
+ Read the record and any notices for the date and reason. 
+
+ Catch up every missed filing , for every year missed. 
+
+ Pay what is owed. Tax, penalties and interest. 
+
+ Get a tax clearance letter if your state uses one (Texas does). 
+
+ File the reinstatement and pay the fee. Online where the state allows it. 
+
+ Confirm the new status, then order a certificate of good standing. One issued before the status changed no longer counts. 
+
+ Put next year's date somewhere you will see it. 
+
+## Four states side by side
+
+ What each state asks for, from its own pages, read 3 December 2026 
+
+ State Status name Clear first File and fee Time limit 
+
+ Texas Forfeited (franchise tax) All franchise tax and Public Information Reports; tax, penalty, interest; then the Comptroller's tax clearance letter (request on Webfile or Form 05-391) Form 801, Application for Reinstatement and Request to Set Aside Tax Forfeiture: $75, on SOSPortal or by mail None: "can reinstate at any time" (Texas SOS) 
+
+ Florida Administratively dissolved The missed annual report(s) Reinstatement on Sunbiz: $100 plus the annual report fee ($138.75) for each year missed None: "at any time after the effective date of dissolution" (s.605.0715) 
+
+ Delaware Canceled (3 years of unpaid annual tax) The annual tax, the $200 late charge, and 1.5% interest a month Certificate of Revival of Domestic LLC: $220 state fee The statute sets none 
+
+ California Suspended (FTB and/or SOS) All past-due returns and balances (minimum $800 a year while registered), a current Statement of Information, good standing with the SOS FTB 3557 LLC, Application for Certificate of Revivor (no filing fee listed by the FTB) After 60 straight months suspended, the FTB can cancel the LLC; once final, no appeal 
+
+Delaware: the Division's tax FAQ says the LLC annual tax is $300, while Delaware Code title 6 s.18-1107(b) as published today reads $400. Ask the Division for the exact bill before you pay. Florida: the fee page lists the annual report at $538.75 if received after 1 May; it does not say whether that rate applies inside a reinstatement, so check the total Sunbiz shows before you pay. 
+
+## What the gap means for your contracts, name and court cases
+
+ Florida: reinstatement "relates back to and takes effect as of the effective date of the administrative dissolution", and the LLC may carry on as if it had not been dissolved. The exception: someone who relied on the dissolution before they knew of the reinstatement keeps their rights (s.605.0715(4)). 
+
+ Delaware: revival validates "all contracts, acts, matters and things" done while the certificate was canceled (s.18-1109). 
+
+ Texas: while forfeited, the entity cannot sue or defend itself in a Texas court, and each director or officer becomes liable for its debts, according to the Comptroller. 
+
+ California: a suspended business cannot legally do business or defend itself in court. Contracts made while not in good standing stay voidable unless you buy Relief from Contract Voidability, which costs $100 per day of the relief period, capped at the tax due for that period. 
+
+ Your name. Florida keeps a dissolved LLC's name off-limits to others for one year after dissolution; after more than a year, Sunbiz checks the name is still free before reinstating. California denies a revivor if the name has gone and makes you choose a new one. If the name matters, reinstate inside the first year. 
+
+## Worked example: a Florida LLC that missed one report
+
+An illustration, not a real company: a Florida LLC misses its 2026 annual report. 
+
+ 1 May 2026: the normal deadline passes. 
+
+ 18 September 2026 (third Friday in September): the last moment to file before dissolution. 
+
+ 25 September 2026 (fourth Friday): the LLC is administratively dissolved, and a notice goes to the email on record. 
+
+ 3 December 2026: the owner finds out when the bank asks for a certificate of status. They file the reinstatement on Sunbiz with the 2026 report and add a $5 certificate of status. 
+
+ Cost: $100 + $138.75 + $5 = $243.75 at the listed rates, or $643.75 if the late report rate is applied. 
+
+ Result: once processed, the reinstatement relates back to 25 September 2026. The name was protected until 25 September 2027. 
+
+ Next date: the 2027 report, due between 1 January and 1 May 2027. 
+
+### Reinstatement record: print and fill
+
+State ______ entity no. ______ status shown ______ 
+
+Date dissolved / forfeited / suspended ___ / ___ / ______ reason ______ 
+
+Name still available? ______ (Florida: one-year window ends ___ / ___ / ______) 
+
+Missed filings, by year: ______________________________ 
+
+Tax, penalties and interest paid $______ on ___ / ___ / ______ 
+
+Tax clearance letter (Texas) received ___ / ___ / ______ 
+
+Reinstatement filed ___ / ___ / ______ fee $______ confirmation no. ______ 
+
+Active status confirmed on the register ___ / ___ / ______ 
+
+Contracts signed while inactive, to review with an attorney: ______ 
+
+New certificate of good standing ordered ___ / ___ / ______ 
+
+Next annual report or tax date ___ / ___ / ______, reminder set 
+
+## Reinstate, or start a new LLC?
+
+ Reinstate if the LLC has a bank account, contracts, leases, licenses, a track record, or assets in its name. In Florida and Delaware the gap is closed backwards; a new LLC starts from nothing. 
+
+ Consider a new LLC only if the old one has no assets or contracts and nothing was signed in its name while inactive. Ask an accountant first: in California the back years of minimum tax stay owed either way. 
+
+## When this page does not apply
+
+ A license, not the LLC, has lapsed. See what happens if a business license expires . 
+
+ You are still active but the report is due soon. Find your state's date in annual report due dates by state , for example Florida or Texas . 
+
+ You need proof you are current. After reinstating, order one: what a certificate of good standing is and how to order one . 
+
+ There is a lawsuit, a sale, or a contract signed while inactive. Talk to a business attorney before you file anything. 
+
+## Questions
+
+ Is there a deadline to reinstate an LLC? 
+It depends on the state and the reason. Florida lets an administratively dissolved LLC apply at any time after dissolution. The Texas Secretary of State says a tax-forfeited entity can reinstate at any time with a Comptroller tax clearance letter. California is the exception to watch: once the Franchise Tax Board's administrative cancellation of a long-suspended LLC is final, there are no appeal rights. 
+ Does reinstatement cover the time the LLC was dissolved? 
+In Florida and Delaware, yes. Florida Statutes section 605.0715(4) says reinstatement relates back to the date of dissolution, and Delaware Code title 6 section 18-1109 says revival validates acts done while the certificate was canceled. In California, contracts made while suspended stay voidable unless the Franchise Tax Board grants relief from contract voidability. 
+
+## Sources
+
+ Texas Secretary of State: Reinstate a business entity 
+
+ Texas Secretary of State: Business fee schedule (Forms 801 and 811) 
+
+ Texas Comptroller: Reinstating or terminating a business 
+
+ Texas Comptroller: Franchise tax account status and forfeiture 
+
+ Florida Division of Corporations: LLC fees 
+
+ Florida Division of Corporations: Reinstatement filing instructions 
+
+ Florida Statutes s.605.0714: Administrative dissolution 
+
+ Florida Statutes s.605.0715: Reinstatement 
+
+ Delaware Code title 6 ss.18-1107 to 18-1109: LLC tax, cancellation and revival 
+
+ Delaware Division of Corporations: Fee schedule revised 1 August 2026 
+
+ Delaware Division of Corporations: Frequently asked tax questions 
+
+ California Franchise Tax Board: My business is suspended 
+
+ California Franchise Tax Board: Administrative dissolution/cancellation 
+
+All sources were read on 3 December 2026. Fees and forms change; the state office is the authority on the day you file. This page is organizational guidance, not legal or tax advice. 
+
+Almost every dissolution on this page started with one missed yearly filing. If you want the annual report, franchise tax and license dates on your phone with reminders ahead of each, Obligio is free for your first three obligations (it does not file reports, pay tax or reinstate entities): download on the App Store or get it on Google Play . Questions about the app go to support . 
+
+## Related
+
+ ASIC annual review date: how to find it, and every deadline that follows it 
+ Business license renewal tracker: what to record, when to set reminders 
+ Home-based business license requirements: a checklist in the order to do it, and what renews 
+ First employee compliance checklist: what to do before day one, in week one, and every year after 
+ Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
+ Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
+ Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
+ How to check if a business license is valid, and what to read on the result 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
@@ -4908,6 +5109,7 @@ If you want the next renewal date on your phone, Obligio is free for your first 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  How to check if a business license is valid, and what to read on the result 
+ How to reinstate an LLC: what to file first, what it costs, and how long you have 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
@@ -5078,6 +5280,7 @@ If a phone reminder with an overdue view suits you better, Obligio is free for y
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  How to check if a business license is valid, and what to read on the result 
+ How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
@@ -5248,6 +5451,7 @@ For the "No" lines in the table, Obligio keeps licenses, policies, bonds and fil
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  How to check if a business license is valid, and what to read on the result 
+ How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
@@ -5442,6 +5646,7 @@ If you would rather keep the calendar and its reminders on your phone, Obligio i
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  How to check if a business license is valid, and what to read on the result 
+ How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
@@ -5594,6 +5799,7 @@ If you want the reminders and the record on your phone, Obligio is free for your
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  How to check if a business license is valid, and what to read on the result 
+ How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
@@ -5770,6 +5976,7 @@ Good standing is lost mostly by missing a once-a-year filing. If you want annual
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  How to check if a business license is valid, and what to read on the result 
+ How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
