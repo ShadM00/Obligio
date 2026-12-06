@@ -1,6 +1,6 @@
 # Obligio: full text of the public guides, tools and state pages
 
-Generated 2026-12-03 from https://obligio.com. Each state section names its official source and the date it was read.
+Generated 2026-12-07 from https://obligio.com. Each state section names its official source and the date it was read.
 
 ---
 
@@ -3262,7 +3262,7 @@ The calculator does date arithmetic only. It does not know your deadline; the is
 ---
 
 URL: https://obligio.com/guides/
-Updated: 2026-12-03
+Updated: 2026-12-07
 
 Business License and Compliance Guides for Small Business 
 
@@ -3283,6 +3283,8 @@ Practical guides for small-business owners on keeping licenses, permits, insuran
 
 ## Guides
 
+ Annual report vs franchise tax: what each one is, which your state wants, and who to pay 
+ An annual report updates your state record; franchise tax is a charge for existing. Which you owe in TX, CA, DE, FL and TN, who collects it, and when. 
  ASIC annual review date: how to find it, and every deadline that follows it 
  Your ASIC annual review date is your registration anniversary. The 28-day, 2-month and 12-month deadlines after it, 2026-27 fees and late fees. 
  Business license renewal tracker: what to record, when to set reminders 
@@ -3315,6 +3317,192 @@ Practical guides for small-business owners on keeping licenses, permits, insuran
  A certificate of good standing proves your LLC or corporation is current with the state. Who issues it, fees in six states, how recent it must be, what if you fail. 
 
 Obligio keeps dates like this on your phone with reminders 30, 14, 7 and 1 days before. It is free for your first three obligations: download on the App Store or get it on Google Play .
+
+---
+
+URL: https://obligio.com/annual-report-vs-franchise-tax/
+Updated: 2026-12-07
+
+Annual Report vs Franchise Tax: Which You Owe, by State | Obligio 
+
+ Skip to content 
+
+GUIDE 
+
+# Annual report vs franchise tax: what each one is, which your state wants, and who to pay
+
+An annual report and a franchise tax are two different things that states often send at different times. The annual report is a filing that confirms or updates the state's record of your company (address, managers, registered agent); it usually goes to the Secretary of State and costs a small fixed fee. The franchise tax is a charge for the privilege of being formed or registered in the state; it usually goes to the state's tax agency and is either a flat amount or worked out from revenue, net worth or shares. Your state may ask for one, both on one form, or both from two different offices. Missing either can cost the company its good standing. On the official pages read on 7 December 2026: Delaware corporations file both together by 1 March; Delaware LLCs file no report but pay $400 by 1 June; California LLCs pay $800 a year to the Franchise Tax Board and file a $20 Statement of Information every two years; Florida asks for an annual report only; Texas wants a franchise tax report and a Public Information Report, both to the Comptroller. 
+
+## How to tell them apart
+
+Look at the notice or the website asking you to file, and ask two questions. 
+
+ Who is asking? A Secretary of State or Division of Corporations is almost always asking for a report. A Comptroller, Department of Revenue or Franchise Tax Board is asking for tax. 
+
+ Does the amount depend on your numbers? A report fee is the same for everyone of your entity type (Florida LLCs: $138.75). A tax may be flat (Delaware LLCs: $400) or calculated (Tennessee: 0.25% of Tennessee net worth, minimum $100). 
+
+The names are not a reliable guide. Texas calls its tax filing the "franchise tax report". California calls its report a "Statement of Information" and its tax an "annual tax". Delaware calls the corporate filing the "Annual Franchise Tax Report" because it is both in one. 
+
+## Five states side by side
+
+ What each state asks of a small LLC or corporation, from its own pages, read 7 December 2026 
+
+ State Annual report (who, when, fee) Franchise or annual tax (who, when, amount) Same filing? 
+
+ Texas Public Information Report (Form 05-102) or Ownership Information Report (05-167), filed with the Comptroller, due 15 May Comptroller, due 15 May (next business day if it falls on a weekend). No tax at or below the No Tax Due Threshold: $2,650,000 for 2026 and 2027 reports Same office and date. Below the threshold, only the information report is filed 
+
+ California LLC: Statement of Information with the Secretary of State, $20, within 90 days of registering and every two years after Franchise Tax Board: $800 annual tax by the 15th day of the 4th month of the tax year (Form 3522), plus an LLC fee from $900 if California income is $250,000 or more (Form 3536), plus Form 568 No: two agencies, different dates 
+
+ Delaware Corporations: annual report, $50 ($25 exempt), by 1 March. LLCs: no annual report Corporations: franchise tax, minimum $175 or $400 by method, on the same filing by 1 March. LLCs: $400 annual tax by 1 June Corporations: yes, one filing. LLCs: tax only 
+
+ Florida Annual report with the Division of Corporations, 1 January to 1 May. LLC $138.75; $538.75 if received after 1 May The Division's pages list no franchise tax. A company taxed as a C corporation should ask its accountant about Florida corporate income tax Report only 
+
+ Tennessee Annual report with the Secretary of State, filed through a TNCaB account (fee shown when you file) Department of Revenue: franchise tax 0.25% of Tennessee net worth (minimum $100) and excise tax 6.5% of Tennessee taxable income, due the 15th day of the 4th month after year end (15 April for a calendar year) No: two agencies 
+
+Delaware: the Division's tax page read today gives the LLC annual tax as $400, matching the Delaware Code figure in our reinstatement guide ; the Division's older tax FAQ said $300. Pay the amount the Division bills. Tennessee: we did not find the LLC annual report fee on a Secretary of State page today, so it is not given here. 
+
+## What happens if you miss one
+
+ Texas: the Comptroller charges $50 on each report filed late, 5% of the tax if paid 1 to 30 days late and 10% after 30 days, with interest from day 61. Its 2026 notices (Forms 05-211 and 05-213) warn of forfeiture of the right to transact business. 
+
+ California: the Secretary of State's $250 penalty for a missed Statement of Information is collected by the Franchise Tax Board, and the Secretary of State says a missed statement can lead to suspension or forfeiture. 
+
+ Delaware: $200 for a corporate annual report not filed by 1 March; $200 for an LLC tax not paid by 1 June; interest of 1.5% a month on unpaid tax. 
+
+ Florida: $400 late fee after 1 May; administrative dissolution at the close of business on the fourth Friday of September if the report is still not filed by the third Friday. 
+
+If it has already gone that far, see how to reinstate a dissolved LLC . 
+
+## Worked example 1: a Texas LLC under the threshold
+
+An illustration, not a real company: a Texas LLC on a calendar year had $400,000 of total revenue in 2026. 
+
+Its 2027 report is below the $2,650,000 No Tax Due Threshold, so it owes no franchise tax and files no No Tax Due Report. 
+
+It still files a Public Information Report (05-102) with the Comptroller. 
+
+15 May 2027 is a Saturday, so the due date moves to Monday 17 May 2027 . 
+
+The information report is the record update; the Comptroller's pages list nothing else to file that year for an entity under the threshold. 
+
+The trap: owners read "no tax due" and file nothing. The information report is still required. 
+
+## Worked example 2: a Delaware LLC doing business in California
+
+An illustration: an LLC formed in Delaware, registered in California in March 2025, calendar tax year, $300,000 of California income in 2027. 
+
+ Its 2027 state obligations 
+
+ Date What To whom Amount 
+
+ Wed 31 March 2027 Statement of Information (window opened 1 October 2026; March registration, odd years) California Secretary of State $20 
+
+ Thu 15 April 2027 Annual tax, Form 3522 Franchise Tax Board $800 
+
+ Tue 1 June 2027 LLC annual tax Delaware Division of Corporations $400 
+
+ Tue 15 June 2027 Estimated LLC fee, Form 3536 ($250,000 to $499,999 band) Franchise Tax Board $900 
+
+ Original return due date Form 568, LLC return of income Franchise Tax Board Filing 
+
+Total paid to the two states in 2027: $20 + $800 + $400 + $900 = $2,120, across five dates and three offices. None of them is a federal filing. The registered agent may forward the Delaware notice; nobody forwards the California ones unless you arrange it. 
+
+### Annual state obligations map: print and fill
+
+State formed in ______ entity type ______ entity no. ______ 
+
+Other states registered in ______________________________ 
+
+Annual report / statement: office ______ due ___ / ___ fee $______ every 1 or 2 years 
+
+Franchise or annual tax: office ______ due ___ / ___ amount $______ flat or calculated 
+
+Information report with the tax (Texas PIR/OIR): due ___ / ___ 
+
+Second state, report: office ______ due ___ / ___ fee $______ 
+
+Second state, tax: office ______ due ___ / ___ amount $______ 
+
+Who receives the notices (agent, accountant, me) ______ 
+
+Reminders set 60 and 14 days before each date ☐ 
+
+Last filed: report ___ / ___ / ______ tax ___ / ___ / ______ 
+
+## Which to deal with first
+
+ If one date is inside 30 days, do that one first, whichever it is. Both cost good standing. 
+
+ If you have a tax bill and a report due the same day (Delaware corporations, Texas), file and pay together; one filing does both. 
+
+ If you only ever hear from the Secretary of State, check the tax agency's page for your entity type. The tax agency may not write to your registered agent. 
+
+ If your company is registered in more than one state, repeat the map for each state. A foreign registration brings that state's report and tax too, as the California example shows. 
+
+## When this page does not apply
+
+ Federal income tax returns (Form 1065, 1120, Schedule C) are separate again; see the small business compliance calendar . 
+
+ Your state is not one of these five. Find its report date and fee in annual report due dates by state , then check that state's tax agency for a franchise or privilege tax. 
+
+ Your company is already dissolved, forfeited or suspended. See how to reinstate an LLC , then order a certificate of good standing . 
+
+ You are working out how much franchise tax to pay on revenue or net worth. That is a tax return; use an accountant or the state's own instructions. 
+
+## Questions
+
+ Is a franchise tax the same as an annual report? 
+No. An annual report is a filing that confirms or updates the state's record of your company: address, managers, registered agent. A franchise tax is a charge for the privilege of being formed or registered in the state. Some states collect both on one form, some use two agencies, and some ask for only one. Missing either can cost the company its good standing. 
+ Do I owe franchise tax if my LLC made no money? 
+Often yes. Delaware charges LLCs a flat $400 a year, California charges every registered LLC $800 a year even if it is not conducting business, and Tennessee's minimum franchise tax is $100 whether the company is active or inactive. Texas is different: an entity at or below the No Tax Due Threshold ($2,650,000 for 2026 and 2027 reports) owes no tax but must still file a Public Information Report or Ownership Information Report. 
+
+## Sources
+
+ Texas Comptroller: Franchise tax (due date, thresholds, penalties, 2026 notices) 
+
+ Texas Comptroller: No Tax Due reporting for report year 2024 and later 
+
+ California Franchise Tax Board: Limited liability company (annual tax, LLC fee, $250 SOS penalty) 
+
+ California Secretary of State: LLC Statement of Information ($20, every two years) 
+
+ California Secretary of State: Statements of Information filing tips (filing windows) 
+
+ Delaware Division of Corporations: Annual report and tax information 
+
+ Florida Division of Corporations: File annual report 
+
+ Florida Division of Corporations: LLC fees 
+
+ Tennessee Department of Revenue: Franchise and excise tax 
+
+ Tennessee Department of Revenue: Due dates and tax rates 
+
+ Tennessee Secretary of State: Business forms and fees (annual reports through TNCaB) 
+
+All sources were read on 7 December 2026. Fees, thresholds and forms change; the state office is the authority on the day you file. This page is organizational guidance, not legal or tax advice. 
+
+Most owners miss one of these because the two notices come from different offices at different times of year. If you want each date on your phone with reminders ahead of it, Obligio is free for your first three obligations; it reminds you, it does not file reports or pay tax: download on the App Store or get it on Google Play . Questions about the app go to support . 
+
+## Related
+
+ ASIC annual review date: how to find it, and every deadline that follows it 
+ Business license renewal tracker: what to record, when to set reminders 
+ Home-based business license requirements: a checklist in the order to do it, and what renews 
+ First employee compliance checklist: what to do before day one, in week one, and every year after 
+ Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
+ Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
+ Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
+ How to check if a business license is valid, and what to read on the result 
+ How to reinstate an LLC: what to file first, what it costs, and how long you have 
+ How to renew a business license: the six steps, and what to have ready 
+ License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
+ Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Small business compliance calendar: the dates that apply to you, and a yearly template 
+ What happens if a business license expires, and what to do today 
+ What is a certificate of good standing? What it proves, what it costs, and how to order one 
+ Annual report due dates by state 
+ Renewal reminder calculator
 
 ---
 
@@ -3464,6 +3652,7 @@ If you want these dates on your phone, Obligio is free for your first three obli
 
 ## Related
 
+ Annual report vs franchise tax: what each one is, which your state wants, and who to pay 
  Business license renewal tracker: what to record, when to set reminders 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
  First employee compliance checklist: what to do before day one, in week one, and every year after 
@@ -3653,6 +3842,7 @@ If you would rather keep the rows and reminders on your phone, Obligio is free f
 
 ## Related
 
+ Annual report vs franchise tax: what each one is, which your state wants, and who to pay 
  ASIC annual review date: how to find it, and every deadline that follows it 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
  First employee compliance checklist: what to do before day one, in week one, and every year after 
@@ -3840,6 +4030,7 @@ If you want the renewal dates on your phone with an overdue view, Obligio is fre
 
 ## Related
 
+ Annual report vs franchise tax: what each one is, which your state wants, and who to pay 
  ASIC annual review date: how to find it, and every deadline that follows it 
  Business license renewal tracker: what to record, when to set reminders 
  First employee compliance checklist: what to do before day one, in week one, and every year after 
@@ -4013,6 +4204,7 @@ Once the first-year dates are known, Obligio keeps them, with your licenses, ins
 
 ## Related
 
+ Annual report vs franchise tax: what each one is, which your state wants, and who to pay 
  ASIC annual review date: how to find it, and every deadline that follows it 
  Business license renewal tracker: what to record, when to set reminders 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
@@ -4172,6 +4364,7 @@ If a phone tracker suits your list, Obligio is free for your first three obligat
 
 ## Related
 
+ Annual report vs franchise tax: what each one is, which your state wants, and who to pay 
  ASIC annual review date: how to find it, and every deadline that follows it 
  Business license renewal tracker: what to record, when to set reminders 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
@@ -4372,6 +4565,7 @@ If you would rather have the reminders on your phone than in a script, Obligio i
 
 ## Related
 
+ Annual report vs franchise tax: what each one is, which your state wants, and who to pay 
  ASIC annual review date: how to find it, and every deadline that follows it 
  Business license renewal tracker: what to record, when to set reminders 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
@@ -4549,6 +4743,7 @@ If a phone tracker suits you, Obligio is free for your first three obligations: 
 
 ## Related
 
+ Annual report vs franchise tax: what each one is, which your state wants, and who to pay 
  ASIC annual review date: how to find it, and every deadline that follows it 
  Business license renewal tracker: what to record, when to set reminders 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
@@ -4742,6 +4937,7 @@ If a phone reminder suits you, Obligio is free for your first three obligations:
 
 ## Related
 
+ Annual report vs franchise tax: what each one is, which your state wants, and who to pay 
  ASIC annual review date: how to find it, and every deadline that follows it 
  Business license renewal tracker: what to record, when to set reminders 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
@@ -4933,6 +5129,7 @@ Almost every dissolution on this page started with one missed yearly filing. If 
 
 ## Related
 
+ Annual report vs franchise tax: what each one is, which your state wants, and who to pay 
  ASIC annual review date: how to find it, and every deadline that follows it 
  Business license renewal tracker: what to record, when to set reminders 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
@@ -5101,6 +5298,7 @@ If you want the next renewal date on your phone, Obligio is free for your first 
 
 ## Related
 
+ Annual report vs franchise tax: what each one is, which your state wants, and who to pay 
  ASIC annual review date: how to find it, and every deadline that follows it 
  Business license renewal tracker: what to record, when to set reminders 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
@@ -5272,6 +5470,7 @@ If a phone reminder with an overdue view suits you better, Obligio is free for y
 
 ## Related
 
+ Annual report vs franchise tax: what each one is, which your state wants, and who to pay 
  ASIC annual review date: how to find it, and every deadline that follows it 
  Business license renewal tracker: what to record, when to set reminders 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
@@ -5443,6 +5642,7 @@ For the "No" lines in the table, Obligio keeps licenses, policies, bonds and fil
 
 ## Related
 
+ Annual report vs franchise tax: what each one is, which your state wants, and who to pay 
  ASIC annual review date: how to find it, and every deadline that follows it 
  Business license renewal tracker: what to record, when to set reminders 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
@@ -5638,6 +5838,7 @@ If you would rather keep the calendar and its reminders on your phone, Obligio i
 
 ## Related
 
+ Annual report vs franchise tax: what each one is, which your state wants, and who to pay 
  ASIC annual review date: how to find it, and every deadline that follows it 
  Business license renewal tracker: what to record, when to set reminders 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
@@ -5791,6 +5992,7 @@ If you want the reminders and the record on your phone, Obligio is free for your
 
 ## Related
 
+ Annual report vs franchise tax: what each one is, which your state wants, and who to pay 
  ASIC annual review date: how to find it, and every deadline that follows it 
  Business license renewal tracker: what to record, when to set reminders 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
@@ -5968,6 +6170,7 @@ Good standing is lost mostly by missing a once-a-year filing. If you want annual
 
 ## Related
 
+ Annual report vs franchise tax: what each one is, which your state wants, and who to pay 
  ASIC annual review date: how to find it, and every deadline that follows it 
  Business license renewal tracker: what to record, when to set reminders 
  Home-based business license requirements: a checklist in the order to do it, and what renews 
