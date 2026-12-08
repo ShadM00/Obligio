@@ -1,6 +1,6 @@
 # Obligio: full text of the public guides, tools and state pages
 
-Generated 2026-12-07 from https://obligio.com. Each state section names its official source and the date it was read.
+Generated 2026-12-09 from https://obligio.com. Each state section names its official source and the date it was read.
 
 ---
 
@@ -3262,7 +3262,7 @@ The calculator does date arithmetic only. It does not know your deadline; the is
 ---
 
 URL: https://obligio.com/guides/
-Updated: 2026-12-07
+Updated: 2026-12-09
 
 Business License and Compliance Guides for Small Business 
 
@@ -3299,6 +3299,8 @@ Practical guides for small-business owners on keeping licenses, permits, insuran
  A compliance tracking spreadsheet that flags due dates itself: copyable formulas, color rules, an email reminder script, and when to switch to an app. 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  Contractor license renewal in four states: cycles, board notice dates, late fees, and a reminder plan for the license, bond and insurance. Printable card. 
+ Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
+ A food truck renews 4 to 6 permits on separate clocks. Each cycle, fee and late penalty in Denver and Austin, a dated example and a record to print. 
  How to check if a business license is valid, and what to read on the result 
  How to check if a business license is valid: which lookup to use, what Active, Inactive and Delinquent mean, and five checks beyond the status line. 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
@@ -3493,6 +3495,7 @@ Most owners miss one of these because the two notices come from different office
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
+ Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -3659,6 +3662,7 @@ If you want these dates on your phone, Obligio is free for your first three obli
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
+ Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -3849,6 +3853,7 @@ If you would rather keep the rows and reminders on your phone, Obligio is free f
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
+ Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -4037,6 +4042,7 @@ If you want the renewal dates on your phone with an overdue view, Obligio is fre
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
+ Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -4211,6 +4217,7 @@ Once the first-year dates are known, Obligio keeps them, with your licenses, ins
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
+ Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -4371,6 +4378,7 @@ If a phone tracker suits your list, Obligio is free for your first three obligat
  First employee compliance checklist: what to do before day one, in week one, and every year after 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
+ Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -4572,6 +4580,7 @@ If you would rather have the reminders on your phone than in a script, Obligio i
  First employee compliance checklist: what to do before day one, in week one, and every year after 
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
+ Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -4750,6 +4759,172 @@ If a phone tracker suits you, Obligio is free for your first three obligations: 
  First employee compliance checklist: what to do before day one, in week one, and every year after 
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
+ Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
+ How to check if a business license is valid, and what to read on the result 
+ How to reinstate an LLC: what to file first, what it costs, and how long you have 
+ How to renew a business license: the six steps, and what to have ready 
+ License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
+ Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Small business compliance calendar: the dates that apply to you, and a yearly template 
+ What happens if a business license expires, and what to do today 
+ What is a certificate of good standing? What it proves, what it costs, and how to order one 
+ Annual report due dates by state 
+ Renewal reminder calculator
+
+---
+
+URL: https://obligio.com/food-truck-license-and-permit-renewals/
+Updated: 2026-12-09
+
+Food Truck Permit Renewal: Every Permit and When It Renews | Obligio 
+
+ Skip to content 
+
+GUIDE 
+
+# Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs
+
+A food truck renews four to six things, each on its own clock: the health or mobile food license (yearly, often counted from your inspection date), any city business license, the fire permit and inspection (yearly), the service tags the fire inspector checks (extinguishers yearly, the hood suppression system every six months), a propane permit or report (yearly), and papers the renewal asks for, such as the commissary agreement and vehicle registration. Write down the expiry date printed on each one, renew the service tags before the fire inspection, and renew the fire permit before the license that asks for it. Below are the real cycles in Denver and Austin, read from their official pages on 9 December 2026, a dated example, and a record to print. 
+
+## Why the dates drift apart
+
+Each permit starts on the day it was issued. The Texas state license expires one year from your pre-licensing inspection ( Texas DSHS ); Austin Fire's annual permit runs from the day you pass its inspection ( Austin Fire ). Inspected for health in August, for fire in September, hood serviced in June: three dates in year one. 
+
+## Denver and Austin side by side
+
+ What a food truck renews in each city, from the official pages listed under Sources, read 9 December 2026 
+
+ Item Denver Austin 
+
+ Food license Retail food mobile license from the Department of Licensing and Consumer Protection; it covers health and fire review. Expires yearly. Fee: $25 for each food-processing activity (cooking raw animal products, reheating, cooling and so on) Since 1 July 2026, a Texas DSHS Mobile Food Vendor license (HB 2844), replacing city health permits. Expires one year from the pre-licensing inspection. Fees due at application: Type I $309; Type II $618 + $400 inspection; Type III $876 + $500 inspection 
+
+ Fire Annual Flammable Operational Permit from Denver Fire if you use any propane; an annual propane exemption letter if you do not Austin Fire Mobile Food Vendor permit if the truck has propane or any appliance that makes grease-laden vapor. Inspection fee $222; annual permit issued after passing. Outside city limits in Travis County: the Travis County Fire Marshal instead 
+
+ Service tags and reports Current hood fire suppression inspection report, attached to the propane permit application Extinguishers: current annual tag. Hood suppression: current six-month tag. Propane System Inspection Report by a licensed LPG plumber, every year, before the fire inspection 
+
+ Papers the renewal asks for Mobile plan renewal packet (or a valid Colorado state license), affidavit of commissary, truck photos, zone use permit and owner's letter if on private property Austin Public Health lists a central preparation facility contract among its food safety resources 
+
+Two Denver pages disagree. The renewal page says the propane permit invoice is $200 a year and that you can renew the license up to 90 days early; the city's food truck guide says $250 and, in its health section, 60 days. Pay the invoice you receive, and start 60 days out so both readings are met. DSHS lists application and inspection fees but no separate renewal fee; confirm the amount when you renew. 
+
+## What happens if one lapses
+
+ Denver: the truck must stop operating until the license is renewed. Within 30 days of expiry you can renew with a 20% penalty; from day 31 to 90, 50%; after 90 days you apply for a new license. A missed city reminder email does not excuse the penalty. 
+
+ Austin fire: operating without a valid permit can bring citations and suspension. A truck that fails, misses, or arrives more than 15 minutes late to its fire inspection pays the $222 fee again. Austin Fire names expired service tags as a common reason for failing. 
+
+ Texas state license: a vendor with no current license anywhere in Texas cannot operate until the pre-licensing inspection is done. 
+
+More on lapses: what happens if a business license expires . 
+
+## Renew in this order
+
+ Service tags first. Have the hood system and extinguishers serviced so the tags are current on inspection day, and get the propane report signed. 
+
+ Fire permit second. Denver asks for your propane permit with the license renewal, and its invoice can take 5 to 7 business days. 
+
+ Food license third, with the fire permit, commissary affidavit and registration in hand. 
+
+## Worked example 1: Denver late fee arithmetic
+
+An illustration, not a real truck: a taco truck that cooks raw meat, heats commercially processed food, cools cooked food and reheats it performs four activities, so its license fee is 4 × $25 = $100 . Say the license expires on 31 March 2027. 
+
+Renew from 30 January 2027 (60 days before): $100. 
+
+Renew on 15 April 2027 (inside the first 30 days): $100 + 20% = $120, and no trading from 1 April until it is renewed. 
+
+Renew on 15 May 2027 (day 45): $100 + 50% = $150. 
+
+After 29 June 2027 (day 90): a new license application. 
+
+## Worked example 2: one Austin truck's year of dates
+
+An illustration: a barbecue truck (DSHS Type III) passed its state pre-licensing inspection on 18 August 2026 and its Austin Fire inspection on 2 September 2026. Its hood tag is dated 10 June 2026 and its extinguisher tags 15 January 2026. 
+
+ Dates for the example truck, in order, with the reminder we would set 
+
+ Due What Reminder 
+
+ 10 Dec 2026 Hood suppression service (six-month tag) 10 Nov 2026 
+
+ 15 Jan 2027 Extinguisher service (annual tags) 15 Dec 2026 
+
+ 10 Jun 2027 Hood suppression service 10 May 2027 
+
+ July 2027 Propane System Inspection Report from a licensed LPG plumber 1 Jul 2027 
+
+ 18 Aug 2027 DSHS license expires 19 Jun 2027 (60 days) 
+
+ 2 Sep 2027 Austin Fire permit, a year after issue (check the date printed on it) 2 Jul 2027 (book the inspection) 
+
+The trap in this example: the hood tag dated 10 June 2027 is current for the September inspection, but if the June service slips, the truck fails on tags alone and pays $222 again. The reminder dates are our suggestion, not a rule from either agency. For other lead times, the renewal reminder calculator works out the dates. 
+
+### Food truck renewal record: print and fill
+
+Food/health license: issued by ______ no. ______ expires ___ / ___ / ______ fee $______ 
+
+City business license (if separate): no. ______ expires ___ / ___ / ______ 
+
+Fire permit: issued by ______ expires ___ / ___ / ______ inspection booked ___ / ___ 
+
+Propane permit or exemption letter: expires ___ / ___ / ______ 
+
+Propane report signed by ______ on ___ / ___ / ______ 
+
+Hood suppression tag dated ___ / ___ / ______ next due ___ / ___ / ______ 
+
+Extinguisher tags dated ___ / ___ / ______ next due ___ / ___ / ______ 
+
+Commissary agreement with ______ ends ___ / ___ / ______ 
+
+Vehicle registration expires ___ / ___ / ______ insurance renews ___ / ___ / ______ 
+
+Private-property sites: zone use permit / owner's letter held for ______ 
+
+## When this page does not apply
+
+ Your city is not Denver or Austin. Search your city or county's .gov site for "mobile food"; the same items appear under other names. See how to renew a business license . 
+
+ You operate elsewhere in Texas. The DSHS state license applies statewide from 1 July 2026; local fire rules still apply where you park. 
+
+ You operate elsewhere in Colorado. Since 1 January 2026 a Denver mobile food license is valid in every Colorado jurisdiction, but you must send it to each county at least 14 days before you trade there. 
+
+ You sell from a home kitchen, not a truck. See the home-based business checklist . 
+
+## Questions
+
+ How often does a food truck permit need to be renewed? 
+Most are yearly, but not on the same day. In Denver the retail food mobile license and the Denver Fire propane permit each renew every year. In Texas the state mobile food vendor license expires one year from its pre-licensing inspection, and Austin Fire issues an annual permit after inspection. The hood fire suppression system needs a new service tag every six months and extinguishers every year. 
+ Do I need the new Texas state license if I already had a city permit? 
+Yes. From 1 July 2026 every mobile food vendor in Texas must hold a license from the Department of State Health Services. A vendor with an existing local license could keep operating while waiting for the state inspection if it applied with proof of that license, paid the fees and kept the application summary on the vehicle. 
+
+## Sources
+
+ City and County of Denver: Renewal retail food mobile application (fees, propane permit, late renewals) 
+
+ City and County of Denver: Mobile retail food truck, trailer and cart guide 
+
+ City and County of Denver: Reciprocal licensing for food trucks 
+
+ Texas Department of State Health Services: Mobile Food Vendors (HB 2844, license types, fees) 
+
+ Austin Public Health: Mobile Food Vendors (transition to DSHS) 
+
+ Austin Fire Department: Mobile Food Vending Fire Inspections 
+
+All sources were read on 9 December 2026. Fees and rules change; the issuing office is the authority on the day you renew. This page is organizational guidance, not legal advice. 
+
+If you want each expiry on your phone with reminders ahead of it, Obligio is free for your first three obligations; it reminds you, it does not file renewals or book inspections: download on the App Store or get it on Google Play . To keep all of these in one place without an app, see the business license renewal tracker . Questions about the app go to support . 
+
+## Related
+
+ Annual report vs franchise tax: what each one is, which your state wants, and who to pay 
+ ASIC annual review date: how to find it, and every deadline that follows it 
+ Business license renewal tracker: what to record, when to set reminders 
+ Home-based business license requirements: a checklist in the order to do it, and what renews 
+ First employee compliance checklist: what to do before day one, in week one, and every year after 
+ Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
+ Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
+ Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -4945,6 +5120,7 @@ If a phone reminder suits you, Obligio is free for your first three obligations:
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
+ Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
@@ -5137,6 +5313,7 @@ Almost every dissolution on this page started with one missed yearly filing. If 
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
+ Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
  How to check if a business license is valid, and what to read on the result 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
@@ -5306,6 +5483,7 @@ If you want the next renewal date on your phone, Obligio is free for your first 
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
+ Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
@@ -5478,6 +5656,7 @@ If a phone reminder with an overdue view suits you better, Obligio is free for y
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
+ Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -5650,6 +5829,7 @@ For the "No" lines in the table, Obligio keeps licenses, policies, bonds and fil
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
+ Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -5846,6 +6026,7 @@ If you would rather keep the calendar and its reminders on your phone, Obligio i
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
+ Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -6000,6 +6181,7 @@ If you want the reminders and the record on your phone, Obligio is free for your
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
+ Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -6178,6 +6360,7 @@ Good standing is lost mostly by missing a once-a-year filing. If you want annual
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
+ Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
