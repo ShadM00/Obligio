@@ -1,6 +1,6 @@
 # Obligio: full text of the public guides, tools and state pages
 
-Generated 2026-12-10 from https://obligio.com. Each state section names its official source and the date it was read.
+Generated 2026-12-14 from https://obligio.com. Each state section names its official source and the date it was read.
 
 ---
 
@@ -3262,7 +3262,7 @@ The calculator does date arithmetic only. It does not know your deadline; the is
 ---
 
 URL: https://obligio.com/guides/
-Updated: 2026-12-10
+Updated: 2026-12-14
 
 Business License and Compliance Guides for Small Business 
 
@@ -3303,6 +3303,8 @@ Practical guides for small-business owners on keeping licenses, permits, insuran
  Contractor license renewal in four states: cycles, board notice dates, late fees, and a reminder plan for the license, bond and insurance. Printable card. 
  Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
  A food truck renews 4 to 6 permits on separate clocks. Each cycle, fee and late penalty in Denver and Austin, a dated example and a record to print. 
+ How to change a registered agent: the filing, the fee, and the order that leaves no gap 
+ Changing a registered agent is one state filing. The form and fee in Texas, California and Delaware, what to do if your agent quits, and a checklist. 
  How to check if a business license is valid, and what to read on the result 
  How to check if a business license is valid: which lookup to use, what Active, Inactive and Delinquent mean, and five checks beyond the status line. 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
@@ -3499,6 +3501,7 @@ Most owners miss one of these because the two notices come from different office
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
+ How to change a registered agent: the filing, the fee, and the order that leaves no gap 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -3667,6 +3670,7 @@ If you want these dates on your phone, Obligio is free for your first three obli
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
+ How to change a registered agent: the filing, the fee, and the order that leaves no gap 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -3859,6 +3863,7 @@ If you would rather keep the rows and reminders on your phone, Obligio is free f
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
+ How to change a registered agent: the filing, the fee, and the order that leaves no gap 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -4049,6 +4054,7 @@ If you want the renewal dates on your phone with an overdue view, Obligio is fre
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
+ How to change a registered agent: the filing, the fee, and the order that leaves no gap 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -4225,6 +4231,7 @@ Once the first-year dates are known, Obligio keeps them, with your licenses, ins
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
+ How to change a registered agent: the filing, the fee, and the order that leaves no gap 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -4401,6 +4408,7 @@ If you want each of these dates on your phone with reminders ahead of it, Obligi
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
+ How to change a registered agent: the filing, the fee, and the order that leaves no gap 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -4563,6 +4571,7 @@ If a phone tracker suits your list, Obligio is free for your first three obligat
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
+ How to change a registered agent: the filing, the fee, and the order that leaves no gap 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -4766,6 +4775,7 @@ If you would rather have the reminders on your phone than in a script, Obligio i
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
+ How to change a registered agent: the filing, the fee, and the order that leaves no gap 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -4946,6 +4956,7 @@ If a phone tracker suits you, Obligio is free for your first three obligations: 
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
+ How to change a registered agent: the filing, the fee, and the order that leaves no gap 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -5112,6 +5123,180 @@ If you want each expiry on your phone with reminders ahead of it, Obligio is fre
  Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
+ How to change a registered agent: the filing, the fee, and the order that leaves no gap 
+ How to check if a business license is valid, and what to read on the result 
+ How to reinstate an LLC: what to file first, what it costs, and how long you have 
+ How to renew a business license: the six steps, and what to have ready 
+ License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
+ Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Small business compliance calendar: the dates that apply to you, and a yearly template 
+ What happens if a business license expires, and what to do today 
+ What is a certificate of good standing? What it proves, what it costs, and how to order one 
+ Annual report due dates by state 
+ Renewal reminder calculator
+
+---
+
+URL: https://obligio.com/how-to-change-registered-agent/
+Updated: 2026-12-14
+
+How to Change Registered Agent: Form, Fee and Timing | Obligio 
+
+ Skip to content 
+
+GUIDE 
+
+# How to change a registered agent: the filing, the fee, and the order that leaves no gap
+
+You change a registered agent by filing one document with the state where the company is registered. Telling the old agent, or signing up with a new one, does not change it. In Texas it is a Change of Registered Agent/Office, $15. In California it is an updated Statement of Information, no fee for a change. In Delaware an LLC files a one-page certificate of amendment, $50. Do it in this order: sign the new agent, get their consent, file, check the state's record, and only then cancel the old agent. If your company is registered in several states, each one needs its own filing. 
+
+## The form and fee in three states
+
+ For an LLC changing its own agent. From each state's own pages and statutes, read 14 December 2026 
+
+ State What you file State fee Know before you start 
+
+ Texas Change of Registered Agent/Office , online in SOSPortal: Business Filings, Start New Filing, Manage an Entity Record $15 ($5 for a nonprofit corporation or cooperative association) Get the new agent's written or electronic consent first. Keep it; you do not send it in. The office must be a Texas street address, not a P.O. box or mailbox service 
+
+ California A new Statement of Information , online at bizfile Online No fee for changes to a statement; $20 for the LLC's regular two-yearly one Since 1 August 2026 the filer needs User Access to the company's record, so request it first. The new statement must be complete, not just the agent's line 
+
+ Delaware Certificate of Amendment Changing Only the Registered Office or Registered Agent , with the state's filing cover memo $50; a certified copy is $50 more The $50 applies only if the document changes nothing else. A general amendment is $200 ( § 18-1105 ). Corporations use a different form , also $50 
+
+California calls the role "agent for service of process". It is the same job. Delaware's change of agent page lists a separate form for each entity type, including companies formed elsewhere and registered there. 
+
+## The five steps, in the order that leaves no gap
+
+ Look up your current record. Find your company in the state's business search. Copy the exact legal name, the file number, and the agent and address now on file. The name on the form has to match. 
+
+ Choose the new agent and get a yes in writing. In Texas, naming someone on the form counts as your statement that they have consented ( Business Organizations Code § 5.2011 ). California says you need advance approval before naming a registered corporate agent ( Secretary of State FAQs ). Ask for the agent's exact registered name and address. 
+
+ File with the state and pay the fee. Save the confirmation. 
+
+ Check the public record. Wait until the state's search shows the new name and address. Save a copy with the date. 
+
+ Cancel the old agent in writing. Ask for anything still held for you, and confirm that automatic renewal is off. If they also filed your annual report or sent reminders, those jobs are now yours or the new agent's. 
+
+Steps 4 and 5 are in that order for a reason. The agent on the state's record is the person a court paper can be served on. If you cancel first, papers can still go to someone who no longer works for you. 
+
+## If your agent quit: how long you have
+
+An agent can resign without your agreement. The time you get depends on the state. 
+
+ Resignation of an LLC's agent with no successor named. The dates assume a letter sent to you on 4 January 2027 and the agent filing as early as, or on the last day, the rule allows 
+
+ State The rule In the example 
+
+ California The agent's authority ends when the resignation is filed. The LLC must "promptly" file a new statement ( Corporations Code § 17701.15 ) No grace period. File the day you learn of it 
+
+ Texas The agent notifies the state before the 11th day after notifying you. The appointment ends on the 31st day after the state receives that ( § 5.204 ) State told by 14 January; agent gone on 14 February if told that day, sooner if told earlier 
+
+ Delaware The agent gives you at least 30 days' notice before filing. The resignation takes effect 30 days after filing. If no new agent is named by then, the LLC's certificate of formation is canceled ( 6 Del. C. § 18-104(d) ) Earliest filing 3 February; new agent needed by 5 March 
+
+Take the Delaware line seriously: the result is not a late fee but the loss of the LLC's certificate. In Texas and Delaware the agent writes to the last address it has for you, so keep that address current. 
+
+## Worked example: one LLC, two states
+
+An illustration, not a real company. An LLC was formed in Delaware and is registered in Texas, where it works. One national agent covers both states and renews on 1 March 2027. The owner wants to switch. 
+
+ Mon 18 January: signs the new agent for both states, with written consent for Texas. 
+
+ Wed 20 January: files in Delaware ($50) and in Texas ($15). State fees: $65. Texas's change filing covers out-of-state companies registered there too ( § 5.202 ). 
+
+ Wed 3 February: checks both state records. If either still shows the old agent, calls that office; there are almost four weeks left. 
+
+ Mon 8 February: both records are right, so cancels the old agent in writing, ahead of the 1 March renewal. 
+
+We have not given processing times because they change. Check each state's current one on the day you file. 
+
+## When the agent files, not you
+
+If your agent has only moved office or changed its own name, the agent can usually fix the record for all its clients at once. Texas has a separate filing for this, and the agent must tell you in writing at least 10 days before ( § 5.203 ). Delaware agents file a certificate too, and must send you a copy ( § 18-104(b) ). Check the state's record afterwards. If it is still wrong, file the change yourself. 
+
+### Registered agent changeover: print and fill, one per state
+
+State ______ exact company name ______________ file no. ______ 
+
+Agent on record now ______________ contract renews ___ / ___ / ______ 
+
+New agent's exact name ______________ street address ______________ 
+
+New agent's consent in writing, dated ___ / ___ / ______ saved 
+
+California only: User Access approved ___ / ___ / ______ 
+
+Filed ___ / ___ / ______ fee $______ confirmation no. ______ 
+
+State record shows the new agent, checked ___ / ___ / ______ copy saved 
+
+Old agent canceled in writing ___ / ___ / ______ auto-renewal off 
+
+Who now handles the annual report and reminders? ______________ 
+
+New agent has my current email, phone and street address 
+
+## When this page does not apply
+
+ Your state is not one of these three. The order of steps still works, but the form and fee will differ. Search your Secretary of State's own site for "change of registered agent". 
+
+ You are a nonprofit, partnership or out-of-state company. The form can differ from the LLC one. Check the entity type before you pay. 
+
+ The state has already dissolved or canceled the company. Start with how to reinstate an LLC . 
+
+ You are only unhappy with the reminders. You may not need to switch. See what registered agent alerts cover . 
+
+ Court papers were sent to the old agent. Reply deadlines may already be running. Call an attorney today, before you deal with the form. 
+
+## Questions
+
+ Do I have to tell my old registered agent before I change? 
+The state filings read for this page (Texas, California and Delaware) are made by your company, and none of the three forms or steps asks for the old agent's signature. Your contract with the old agent is a separate matter: cancel it under its own terms, after the state shows the new agent, so you are not billed for another year. 
+ Can I be my own registered agent? 
+Often yes as an individual, if you live in the state. Texas accepts an individual resident who has consented, and California accepts an individual who resides there. The company itself cannot be its own agent in Texas or California. Delaware's LLC Act does allow the LLC itself, but it needs a business office in Delaware that matches the registered office. Your name and street address go on the public record. 
+ Does changing the registered agent change my business address? 
+No. The registered office is the address where legal papers are delivered, and it belongs to the agent. Your principal office, mailing address, tax registrations and license addresses stay as they were, and each is updated separately if it has also changed. 
+
+## Sources
+
+ Texas Secretary of State: Update a business entity record (steps, consent, address rule, fee) 
+
+ Texas Secretary of State: Business fee schedule 
+
+ Texas Business Organizations Code, Chapter 5 (§§ 5.201 to 5.206) 
+
+ California Secretary of State: Statements of Information (User Access) 
+
+ California Secretary of State: Frequently Asked Questions (who can be an agent, when to file) 
+
+ California Corporations Code § 17701.14 (change of agent by statement of information) 
+
+ California Corporations Code § 17701.15 (resignation of agent) 
+
+ California Corporations Code § 17702.09 (contents of the statement) 
+
+ California Government Code § 12190 (fees) 
+
+ Delaware Division of Corporations: Change of Agent Forms for Entities 
+
+ Delaware Code, Title 6, § 18-104 (registered agent, resignation) 
+
+ Delaware Code, Title 6, § 18-1105 (fees) 
+
+All sources were read on 14 December 2026. Example dates are our arithmetic from the rules above. Fees and rules change; the state is the authority on the day you file. This page is organizational guidance, not legal advice. 
+
+A new agent resets who reminds you about what, so put the state report and the agent's renewal date somewhere you control. Obligio is free for your first three obligations; it reminds you, it does not act as a registered agent or file anything: download on the App Store or get it on Google Play . A spreadsheet works too. State report dates are in annual report due dates by state . 
+
+## Related
+
+ Annual report vs franchise tax: what each one is, which your state wants, and who to pay 
+ ASIC annual review date: how to find it, and every deadline that follows it 
+ Business license renewal tracker: what to record, when to set reminders 
+ Home-based business license requirements: a checklist in the order to do it, and what renews 
+ First employee compliance checklist: what to do before day one, in week one, and every year after 
+ Single member LLC requirements: every recurring filing and payment, in one dated checklist 
+ Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
+ Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
+ Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
+ Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -5309,6 +5494,7 @@ If a phone reminder suits you, Obligio is free for your first three obligations:
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
+ How to change a registered agent: the filing, the fee, and the order that leaves no gap 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
@@ -5503,6 +5689,7 @@ Almost every dissolution on this page started with one missed yearly filing. If 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
+ How to change a registered agent: the filing, the fee, and the order that leaves no gap 
  How to check if a business license is valid, and what to read on the result 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
@@ -5674,6 +5861,7 @@ If you want the next renewal date on your phone, Obligio is free for your first 
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
+ How to change a registered agent: the filing, the fee, and the order that leaves no gap 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
@@ -5848,6 +6036,7 @@ If a phone reminder with an overdue view suits you better, Obligio is free for y
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
+ How to change a registered agent: the filing, the fee, and the order that leaves no gap 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -6022,6 +6211,7 @@ For the "No" lines in the table, Obligio keeps licenses, policies, bonds and fil
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
+ How to change a registered agent: the filing, the fee, and the order that leaves no gap 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -6220,6 +6410,7 @@ If you would rather keep the calendar and its reminders on your phone, Obligio i
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
+ How to change a registered agent: the filing, the fee, and the order that leaves no gap 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -6376,6 +6567,7 @@ If you want the reminders and the record on your phone, Obligio is free for your
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
+ How to change a registered agent: the filing, the fee, and the order that leaves no gap 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
@@ -6556,6 +6748,7 @@ Good standing is lost mostly by missing a once-a-year filing. If you want annual
  Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
  Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
  Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
+ How to change a registered agent: the filing, the fee, and the order that leaves no gap 
  How to check if a business license is valid, and what to read on the result 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
