@@ -5160,7 +5160,7 @@ You change a registered agent by filing one document with the state where the co
 
  California A new Statement of Information , online at bizfile Online No fee for changes to a statement; $20 for the LLC's regular two-yearly one Since 1 August 2026 the filer needs User Access to the company's record, so request it first. The new statement must be complete, not just the agent's line 
 
- Delaware Certificate of Amendment Changing Only the Registered Office or Registered Agent , with the state's filing cover memo $50; a certified copy is $50 more The $50 applies only if the document changes nothing else. A general amendment is $200 ( § 18-1105 ). Corporations use a different form , also $50 
+ Delaware Certificate of Amendment Changing Only the Registered Office or Registered Agent , with the state's filing cover memo $50; a certified copy is $50 more The $50 applies only if the document changes nothing else. A general amendment is $180 ( § 18-1105 ). Corporations use a different form , also $50 
 
 California calls the role "agent for service of process". It is the same job. Delaware's change of agent page lists a separate form for each entity type, including companies formed elsewhere and registered there. 
 
