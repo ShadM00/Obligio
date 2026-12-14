@@ -85,6 +85,40 @@ rescue => e
   glitchtip_warning('JS source maps', e.message)
 end
 
+# deliver sets the phased rollout and "release manually" in its metadata step, which skip_metadata turns off, so
+# `phased_release: true, automatic_release: false` do nothing when a lane submits with it. This sets both on the
+# version before it is submitted: a failure here stops the lane with nothing sent to review.
+# Call it after app_store_connect_api_key, which signs in. A blank version means the one being edited, as in deliver.
+def prepare_app_store_version!(bundle_id, app_version, phased: true)
+  app_version = app_version.to_s
+  platform = Spaceship::ConnectAPI::Platform::IOS
+  app = Spaceship::ConnectAPI::App.find(bundle_id)
+  UI.user_error!("No App Store Connect app for #{bundle_id}") unless app
+  app.ensure_version!(app_version, platform: platform) unless app_version.empty?
+  version = app.get_edit_app_store_version(platform: platform)
+  unless version && (app_version.empty? || version.version_string == app_version)
+    UI.user_error!("App Store Connect has no editable version #{app_version}")
+  end
+
+  manual = Spaceship::ConnectAPI::AppStoreVersion::ReleaseType::MANUAL
+  version.update(attributes: { releaseType: manual }) unless version.release_type == manual
+  return UI.success("App Store version #{version.version_string}: manual release") unless phased
+
+  existing = begin
+    version.fetch_app_store_version_phased_release
+  rescue StandardError => e
+    raise unless e.message.include?("No data") # how spaceship reports that there isn't one
+
+    nil
+  end
+  unless existing
+    version.create_app_store_version_phased_release(
+      attributes: { phasedReleaseState: Spaceship::ConnectAPI::AppStoreVersionPhasedRelease::PhasedReleaseState::INACTIVE }
+    )
+  end
+  UI.success("App Store version #{version.version_string}: manual release, phased rollout")
+end
+
 platform :ios do
   desc 'Build a signed App Store archive and upload it to TestFlight'
   lane :release do
@@ -160,8 +194,10 @@ platform :ios do
 
   desc 'Submit an already-uploaded build for review: fastlane ios submit_existing version:1.4 build:202610311240'
   lane :submit_existing do |options|
+    api_key = app_store_connect_api_key!
+    prepare_app_store_version!('com.obligio.app', options[:version])
     upload_to_app_store(
-      api_key: app_store_connect_api_key!,
+      api_key: api_key,
       app_version: options[:version],
       build_number: options[:build].to_s,
       skip_binary_upload: true,
