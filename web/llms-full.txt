@@ -1,6 +1,6 @@
 # Obligio: full text of the public guides, tools and state pages
 
-Generated 2026-12-15 from https://obligio.com. Each state section names its official source and the date it was read.
+Generated 2026-12-16 from https://obligio.com. Each state section names its official source and the date it was read.
 
 ---
 
@@ -3262,7 +3262,7 @@ The calculator does date arithmetic only. It does not know your deadline; the is
 ---
 
 URL: https://obligio.com/guides/
-Updated: 2026-12-14
+Updated: 2026-12-16
 
 Business License and Compliance Guides for Small Business 
 
@@ -3315,6 +3315,8 @@ Practical guides for small-business owners on keeping licenses, permits, insuran
  Set license renewal reminders in Google Calendar: the two-event setup, its 4-week and 5-reminder limits, a dated example, and when a tracker fits better. 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
  Registered agent alerts track state filings like the annual report. What they miss (licenses, insurance, bonds), two services checked, and a coverage map. 
+ Single member LLC vs sole proprietorship: what the LLC adds to your year, and what it costs in New York and Florida 
+ Same federal tax return, different state paperwork. What a single member LLC adds over a sole proprietorship each year, with New York and Florida fees. 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  A small business compliance calendar for the year: federal filing dates by entity type and headcount, with sources, and a yearly template to copy. 
  What happens if a business license expires, and what to do today 
@@ -3507,6 +3509,7 @@ Most owners miss one of these because the two notices come from different office
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Single member LLC vs sole proprietorship: what the LLC adds to your year, and what it costs in New York and Florida 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -3676,6 +3679,7 @@ If you want these dates on your phone, Obligio is free for your first three obli
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Single member LLC vs sole proprietorship: what the LLC adds to your year, and what it costs in New York and Florida 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -3869,6 +3873,7 @@ If you would rather keep the rows and reminders on your phone, Obligio is free f
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Single member LLC vs sole proprietorship: what the LLC adds to your year, and what it costs in New York and Florida 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -4060,6 +4065,7 @@ If you want the renewal dates on your phone with an overdue view, Obligio is fre
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Single member LLC vs sole proprietorship: what the LLC adds to your year, and what it costs in New York and Florida 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -4237,6 +4243,7 @@ Once the first-year dates are known, Obligio keeps them, with your licenses, ins
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Single member LLC vs sole proprietorship: what the LLC adds to your year, and what it costs in New York and Florida 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -4414,6 +4421,7 @@ If you want each of these dates on your phone with reminders ahead of it, Obligi
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Single member LLC vs sole proprietorship: what the LLC adds to your year, and what it costs in New York and Florida 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -4577,6 +4585,7 @@ If a phone tracker suits your list, Obligio is free for your first three obligat
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Single member LLC vs sole proprietorship: what the LLC adds to your year, and what it costs in New York and Florida 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -4781,6 +4790,7 @@ If you would rather have the reminders on your phone than in a script, Obligio i
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Single member LLC vs sole proprietorship: what the LLC adds to your year, and what it costs in New York and Florida 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -4962,6 +4972,7 @@ If a phone tracker suits you, Obligio is free for your first three obligations: 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Single member LLC vs sole proprietorship: what the LLC adds to your year, and what it costs in New York and Florida 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -5129,6 +5140,7 @@ If you want each expiry on your phone with reminders ahead of it, Obligio is fre
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Single member LLC vs sole proprietorship: what the LLC adds to your year, and what it costs in New York and Florida 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -5302,6 +5314,7 @@ A new agent resets who reminds you about what, so put the state report and the a
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Single member LLC vs sole proprietorship: what the LLC adds to your year, and what it costs in New York and Florida 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -5499,6 +5512,7 @@ If a phone reminder suits you, Obligio is free for your first three obligations:
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Single member LLC vs sole proprietorship: what the LLC adds to your year, and what it costs in New York and Florida 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -5694,6 +5708,7 @@ Almost every dissolution on this page started with one missed yearly filing. If 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Single member LLC vs sole proprietorship: what the LLC adds to your year, and what it costs in New York and Florida 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -5866,6 +5881,7 @@ If you want the next renewal date on your phone, Obligio is free for your first 
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Single member LLC vs sole proprietorship: what the LLC adds to your year, and what it costs in New York and Florida 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -6041,6 +6057,7 @@ If a phone reminder with an overdue view suits you better, Obligio is free for y
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Single member LLC vs sole proprietorship: what the LLC adds to your year, and what it costs in New York and Florida 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -6216,6 +6233,177 @@ For the "No" lines in the table, Obligio keeps licenses, policies, bonds and fil
  How to reinstate an LLC: what to file first, what it costs, and how long you have 
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
+ Single member LLC vs sole proprietorship: what the LLC adds to your year, and what it costs in New York and Florida 
+ Small business compliance calendar: the dates that apply to you, and a yearly template 
+ What happens if a business license expires, and what to do today 
+ What is a certificate of good standing? What it proves, what it costs, and how to order one 
+ Annual report due dates by state 
+ Renewal reminder calculator
+
+---
+
+URL: https://obligio.com/single-member-llc-vs-sole-proprietorship-compliance/
+Updated: 2026-12-16
+
+Single Member LLC vs Sole Proprietorship: Yearly Costs | Obligio 
+
+ Skip to content 
+
+GUIDE 
+
+# Single member LLC vs sole proprietorship: what the LLC adds to your year, and what it costs in New York and Florida
+
+For federal income tax there is no difference: by default a one-owner LLC and a sole proprietorship both report on Schedule C with the owner's Form 1040. The difference is state paperwork. A sole proprietorship has no state formation filing and no state report; you register a trade name only if you use one. A single member LLC is formed with a state filing and then owes the state something on a schedule. In Florida that is a $138.75 annual report every year, due by 1 May. In New York it is $200 to form, newspaper publication plus a $50 certificate within 120 days, a $25 state filing fee every year and a $9 biennial statement every two years. Below: the side-by-side, five years of fees in both states, and a card listing the dates an LLC adds. 
+
+## The yearly side-by-side
+
+ One owner, an individual, calendar tax year, default tax treatment, no employees. From the IRS and each state's own pages and statutes, read 16 December 2026 
+
+ Obligation Sole proprietorship Single member LLC 
+
+ Federal income tax return Form 1040 with Schedule C and Schedule SE The same, unless the LLC elects corporate tax treatment on Form 8832 ( IRS ) 
+
+ Quarterly estimated tax Four payments a year if you expect to owe $1,000 or more ( IRS ) The same 
+
+ Forming the business No state filing Florida: articles of organization $100 and registered agent designation $25 ( s. 605.0213 ). New York: articles of organization $200 ( Department of State ) 
+
+ One-time follow-up None New York: publish a notice in two newspapers for six weeks, then file a Certificate of Publication, $50, within 120 days. Adopt a written operating agreement within 90 days 
+
+ State report None Florida: annual report, 1 January to 1 May every year, $138.75 ( s. 605.0212 ). New York: biennial statement, $9, in the month the LLC was formed, every two years ( Department of State ) 
+
+ State fee tied to income None New York: Form IT-204-LL, $25 a year for a disregarded LLC with New York income, due by 15 March for a calendar year; no extension ( Tax Department ). Florida: none among the LLC fees in the statutes read for this page 
+
+ Agent for legal papers None Florida: a registered agent, designated at formation. New York: the LLC names the Secretary of State as its agent and gives a mailing address for forwarded papers; a separate agent is optional 
+
+ Trade name Florida: fictitious name, $50, valid to 31 December of the fifth year ( s. 865.09 ). New York: business certificate from the county clerk ( NYC Business ). Only if you trade under a name other than your own Only if the LLC trades under a name other than its full registered name 
+
+ City or county license, sales tax permit Same for both: they follow the place and the work, not the structure. See how to renew a business license 
+
+Florida's $138.75 is two statutory amounts: a $50 annual report fee and an $88.75 supplemental fee paid with it ( s. 607.193 ). The same section sets a $400 late charge if the fee is paid after 1 May. 
+
+## Five years of state fees, worked out
+
+An illustration, not a real business: a graphic designer, one owner, no employees, who starts on Monday 8 February 2027. The table counts only the state fees above, for 2027 to 2031. Federal returns are the same either way, so they are left out. 
+
+ State fees over the first five years. Our arithmetic from the fees in the side-by-side table; newspaper costs and paid registered agents not included 
+
+ Item Florida LLC New York LLC Sole proprietor, either state 
+
+ Formation, 2027 $125 $200 $0 
+
+ Certificate of Publication, 2027 None $50, plus two newspapers' charges $0 
+
+ State report 4 × $138.75 = $555 (2028 to 2031; the first report is due the year after formation) 2 × $9 = $18 (February 2029 and February 2031, on our reading of "every two years") $0 
+
+ IT-204-LL None 5 × $25 = $125 (tax years 2027 to 2031; the 2031 fee is paid by 15 March 2032) $0 
+
+ Trade name, if used $50 if the LLC uses another name County clerk's fee, if used Florida $50 for 2027 to 2031; New York county clerk's fee 
+
+ Total before newspapers and agent $680 $393 $0 to $50 
+
+The New York total leaves out the newspapers. The county clerk designates them and each sets its own price, so ask before you file: the 120-day clock starts at formation. In Florida the $400 late charge is close to three years of reports. 
+
+## What missing a date costs
+
+ Florida. After 1 May the $400 late charge applies. An LLC that has not filed its report cannot bring or defend a lawsuit in a Florida court until it files and pays, and it can be administratively dissolved ( s. 605.0212(6) ). If that happens, see how to reinstate an LLC . 
+
+ New York. No publication and Certificate of Publication within 120 days means the LLC's authority to carry on business is suspended. A missed biennial statement shows the LLC as past due on any certificate of status, which "may prevent" some transactions, in the Department of State's words. 
+
+## A rule for the paperwork side of the choice
+
+This covers only the filings. Whether limited liability is worth it for your work is a legal question; New York's Department of State recommends legal and financial advice before choosing a business form, and so do we. 
+
+ If you are forming the LLC: put every date on the card below into a calendar or tracker before you file. In Florida a report filed after 1 May costs $538.75 instead of $138.75. 
+
+ If you are in New York: ask the county clerk which two newspapers to use, and get both prices, before you file the articles. They are the one first-year cost no state page lists. 
+
+ If you are testing an idea: a sole proprietorship has no state report. Register a trade name if you use one. 
+
+ If you hire, sell taxable goods, or will elect S corporation treatment: the comparison above is not complete for you. Ask an accountant, and see the first employee compliance checklist . 
+
+### Dates an LLC adds: print and fill
+
+State ______ LLC formed on ___ / ___ / ______ file or DOS ID no. ______ 
+
+New York: newspapers chosen ______ / ______ publication ends ___ / ___ / ______ 
+
+New York: Certificate of Publication filed by ___ / ___ / ______ (formation + 120 days) 
+
+New York: operating agreement signed by ___ / ___ / ______ (formation + 90 days) 
+
+Florida: annual report window 1 January to 1 May; filed ___ / ___ / ______ $138.75 
+
+New York: biennial statement month ______ next due ______ $9 
+
+New York: IT-204-LL $25 paid by 15 March ______ 
+
+Registered agent ______ renews ___ / ___ / ______ address checked 
+
+Trade name registered ___ / ___ / ______ expires ___ / ___ / ______ 
+
+Reminders set 60 and 14 days before each date 
+
+## When this page does not apply
+
+ Your state is not New York or Florida. The federal side is the same. Find your state's report date in annual report due dates by state . Check for a state tax in annual report vs franchise tax . California and Texas are worked through in the single member LLC requirements checklist ; California also charges LLCs an $800 annual tax, sourced there. 
+
+ Two owners. A sole proprietorship has one owner. The IRS treats an LLC with two or more members as a partnership unless it elects otherwise ( IRS ). See the small business compliance calendar . 
+
+ A licensed profession. Doctors, lawyers, accountants and others may need a professional LLC with its own rules. New York forms these under a separate section of its LLC law. 
+
+ You need to know whether the LLC would protect your home or savings. That depends on facts this page cannot know. Ask an attorney in your state. 
+
+## Questions
+
+ Does a single member LLC pay more federal income tax than a sole proprietorship? 
+Not by default. Unless it elects corporate treatment on Form 8832, a one-member LLC owned by an individual is reported on Schedule C with Form 1040, as a sole proprietorship is. The extra costs are at the state level. 
+ Does a sole proprietor have to register with the state? 
+Not to exist. A sole proprietorship has no formation filing. You register a trade name only if you do business under a name other than your own legal name: in Florida a fictitious name registration with the Division of Corporations ($50, valid to 31 December of the fifth year), in New York a business certificate with the county clerk. City and county licenses apply to both structures. 
+
+## Sources
+
+ IRS: Single member limited liability companies (disregarded entity, Form 8832, Schedule C, two-member LLCs) 
+
+ IRS: Estimated taxes ($1,000 rule) 
+
+ New York Department of State: Forming a Limited Liability Company in New York ($200, publication, $50 certificate, 120 days, operating agreement, Secretary of State as agent) 
+
+ New York Department of State: Biennial Statements ($9, filing month, past-due status) 
+
+ New York Department of Taxation and Finance: Partnership, LLC, and LLP annual filing fee (IT-204-LL) 
+
+ NYC Business: Business Certificate for Sole Proprietorships and General Partnerships 
+
+ Florida Statutes s. 605.0212 (LLC annual report, 1 January to 1 May, consequences) 
+
+ Florida Statutes s. 605.0213 (LLC fees) 
+
+ Florida Statutes s. 607.193 (supplemental fee $88.75, $400 late charge) 
+
+ Florida Statutes s. 865.09 (fictitious names, $50, five-year term) 
+
+All sources were read on 16 December 2026. Florida's Sunbiz pages and the New York county clerks' pages returned a bot check that day, so Florida fees are taken from the statutes and New York county clerk fees are not given. The five-year totals are our arithmetic. Fees and rules change; the state is the authority on the day you file. This page is organizational guidance, not legal or tax advice. 
+
+Whichever you choose, the dates are what matter. Obligio is free for your first three obligations; it reminds you before each date, and it does not file anything or act as a registered agent: download on the App Store or get it on Google Play . A spreadsheet works too, and the small business compliance calendar has the federal dates for both. 
+
+## Related
+
+ Annual report vs franchise tax: what each one is, which your state wants, and who to pay 
+ ASIC annual review date: how to find it, and every deadline that follows it 
+ Business license renewal tracker: what to record, when to set reminders 
+ Home-based business license requirements: a checklist in the order to do it, and what renews 
+ First employee compliance checklist: what to do before day one, in week one, and every year after 
+ Single member LLC requirements: every recurring filing and payment, in one dated checklist 
+ Compliance software for small business: which kind you need, what it costs, and when a spreadsheet is enough 
+ Compliance tracking spreadsheet or tracker app: make the spreadsheet work, and know when to switch 
+ Contractor license renewal: when the board writes, what late costs, and a reminder plan that covers the bond and insurance too 
+ Food truck permit renewal: every permit your truck carries, when each one renews, and what a lapse costs 
+ How to change a registered agent: the filing, the fee, and the order that leaves no gap 
+ How to check if a business license is valid, and what to read on the result 
+ How to reinstate an LLC: what to file first, what it costs, and how long you have 
+ How to renew a business license: the six steps, and what to have ready 
+ License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
+ Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
@@ -6416,6 +6604,7 @@ If you would rather keep the calendar and its reminders on your phone, Obligio i
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Single member LLC vs sole proprietorship: what the LLC adds to your year, and what it costs in New York and Florida 
  What happens if a business license expires, and what to do today 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
  Annual report due dates by state 
@@ -6573,6 +6762,7 @@ If you want the reminders and the record on your phone, Obligio is free for your
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Single member LLC vs sole proprietorship: what the LLC adds to your year, and what it costs in New York and Florida 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What is a certificate of good standing? What it proves, what it costs, and how to order one 
  Annual report due dates by state 
@@ -6754,6 +6944,7 @@ Good standing is lost mostly by missing a once-a-year filing. If you want annual
  How to renew a business license: the six steps, and what to have ready 
  License renewal reminders in Google Calendar: the setup that works, where it stops, and when a tracker fits better 
  Registered agent compliance alerts: what they cover, what they leave to you, and how to fill the gap 
+ Single member LLC vs sole proprietorship: what the LLC adds to your year, and what it costs in New York and Florida 
  Small business compliance calendar: the dates that apply to you, and a yearly template 
  What happens if a business license expires, and what to do today 
  Annual report due dates by state 
