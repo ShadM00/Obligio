@@ -40,6 +40,23 @@ ORG_ID = f"{SITE}/#organization"
 NOTE = ("Organisational guidance, not legal or tax advice. "
         "Check the official page before you file.")
 HAND_PAGES = ["privacy", "terms", "support"]  # served at /privacy etc.
+GA_ID = "G-PQVXEQHN8M"
+NO_COOKIE_REGIONS = ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV",
+                     "LT", "LU", "MT", "NL", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "IS", "LI", "NO", "GB", "CH"]
+_ADS = {"ad_storage": "denied", "ad_user_data": "denied", "ad_personalization": "denied"}
+# Google Analytics for the public pages only (never privacy, terms or support). Runs only on
+# the live host. Google's script reads the address from the browser, so the tag does not load
+# at all when this address, or the page of ours the visitor came from, carries anything but
+# marketing labels. Ads and Google signals are off; no Analytics cookies in the EEA, UK and CH.
+ANALYTICS = f"""<script>(function(){{if(location.origin!=='{SITE}')return;
+function clean(u){{u=new URL(u);var ok=!/=/.test(u.hash);u.searchParams.forEach(function(v,k){{if(!/^(utm_[a-z_]+|gclid|gbraid|wbraid|fbclid|msclkid|srsltid|ref)$/.test(k))ok=false}});return ok}}
+var r=document.referrer;if(!clean(location.href)||(r.indexOf('{SITE}/')===0&&!clean(r)))return;
+window.dataLayer=window.dataLayer||[];window.gtag=function(){{dataLayer.push(arguments)}};
+gtag('consent','default',{json.dumps({**_ADS, "analytics_storage": "denied", "region": NO_COOKIE_REGIONS}, separators=(",", ":"))});
+gtag('consent','default',{json.dumps({**_ADS, "analytics_storage": "granted"}, separators=(",", ":"))});
+gtag('js',new Date());
+gtag('config','{GA_ID}',{{allow_google_signals:false,allow_ad_personalization_signals:false}});
+var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id={GA_ID}';document.head.appendChild(s)}})();</script>"""
 GENERATED = {"annual-report-due-dates", "renewal-reminder-calculator", "guides"}
 
 e = html.escape
@@ -124,6 +141,7 @@ def page(*, title: str, desc: str, path: str, body: str, lds: list[dict],
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+{ANALYTICS}
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{url}">
@@ -515,6 +533,7 @@ def patch_guide(g: dict, gs: list[dict]) -> None:
     h = common_head_fixes(h)
     h = between(h, "crumbs", crumbs_html(trail), r'<main id="main" class="page">\s*', before=False)
     h = between(h, "breadcrumb-ld", ld({"@context": "https://schema.org", **breadcrumb_ld(trail)}), r"</head>")
+    h = between(h, "analytics", ANALYTICS, r"</head>")
     others = [x for x in gs if x["path"] != g["path"]]
     related = ('<h2>Related</h2><ul class="related">'
                + "".join(f'<li><a href="{x["path"]}">{e(x["h1"] or x["title"])}</a></li>' for x in others)
@@ -528,6 +547,7 @@ def patch_guide(g: dict, gs: list[dict]) -> None:
 def patch_home(states: list[dict]) -> None:
     f = WEB / "index.html"
     h = common_head_fixes(f.read_text())
+    h = between(h, "analytics", ANALYTICS, r"</head>")
     block = ('<section class="feature-section resources"><div class="section-heading"><p class="kicker">FREE RESOURCES'
              '</p><h2>Find a date. Keep it.</h2></div><div class="cards">'
              f'<article><span>TABLE</span><h3><a href="/annual-report-due-dates/">Annual report due dates by state</a></h3>'
