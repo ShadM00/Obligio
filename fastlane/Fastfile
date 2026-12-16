@@ -70,6 +70,22 @@ rescue => e
   glitchtip_warning('iOS dSYMs', e.message)
 end
 
+# Upload the R8 mapping inside the AAB just built to GlitchTip, so native Android stack traces read properly
+# (R8 has been on since 1.4.1). Play and Crashlytics read the mapping themselves. Non-fatal, like the other uploads.
+# The release is the one the app reports: com.obligio.app@<versionName>+<versionCode>.
+def upload_glitchtip_mapping!
+  krontelli = File.expand_path('~/Dev/Krontelli')
+  script = File.join(krontelli, 'infra/scripts/upload-native-symbols.py')
+  aab = File.expand_path('../android/app/build/outputs/bundle/release/app-release.aab', __dir__)
+  missing = [script, File.join(krontelli, '.secrets/glitchtip-api-token'), aab].reject { |path| File.exist?(path) }
+  UI.user_error!("Not on this machine: #{missing.join(', ')}") unless missing.empty?
+  gradle_file = File.read(File.expand_path('../android/app/build.gradle', __dir__))
+  release = "com.obligio.app@#{gradle_file[/versionName\s+"([^"]+)"/, 1]}+#{gradle_file[/versionCode\s+(\d+)/, 1]}"
+  sh('python3', script, '--slug', 'obligio', '--release', release, '--aab', aab)
+rescue => e
+  glitchtip_warning('the R8 mapping', e.message)
+end
+
 # Upload the JS source maps of the build just made to GlitchTip, so errors read properly.
 # The script finds the credentials itself. Non-fatal: a GlitchTip outage must never block a store release.
 def upload_glitchtip_sourcemaps!(platform)
@@ -268,6 +284,7 @@ platform :android do
       gradle(task: 'bundleRelease', project_dir: 'android')
     end
     upload_glitchtip_sourcemaps!(:android)
+    upload_glitchtip_mapping!
 
     upload_to_play_store(
       track: ENV.fetch('PLAY_TRACK', 'internal'),
