@@ -30,3 +30,21 @@ Apple: Tap “Sign in to get started”, then enter the supplied credentials in 
 Google Play: Tap “Sign in to get started”, then enter the supplied credentials in the sign-in screen. The sample business is ready to inspect. The dedicated account has Obligio Plus access without a purchase.
 
 Add claims about no OTP, no MFA and no location restrictions only after testing those settings. Preserve access throughout review and subsequent updates.
+
+## Dedicated test-address review account — December 16, 2026
+
+Store reviewers were signing in as the owner's own business address. Every sign-in from a
+new device made Clerk email a code to that inbox, which the reviewer could not read. A
+separate review account now exists so reviewers never touch the owner's account.
+
+- Clerk production user `user_3NXtGIvYcM8GYAheleSdePyCEpf`, email `appreview+clerk_test@example.com`,
+  verified, no password. It signs in by email code only. With Clerk test mode on, a `+clerk_test`
+  address sends no email and accepts the fixed test code from Clerk's documentation.
+- Convex production business `Review Demo LLC` (US, California, food & beverage, company) with four
+  upcoming obligations adopted from templates.
+- RevenueCat project Obligio: customer created and `obligio_plus` granted for an unlimited duration.
+
+Still to do before the stores use it: confirm test mode is on for the Obligio production instance
+(Clerk dashboard → Settings), sign in once on a device to confirm, then switch the username and
+instructions in App Store Connect and Play Console to this address. After that, change the old
+account's password, because reviewers have seen it.
