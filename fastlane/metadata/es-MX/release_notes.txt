@@ -1,1 +1,1 @@
-Las notificaciones ahora llegan a través de nuestro propio servicio, con mejores informes de errores. Mejoras de fiabilidad.
+Inicio de sesión más fiable, con menos errores cuando tu sesión necesita renovarse. Las estadísticas de uso ahora también llegan a nuestro propio servidor, junto con Firebase.
