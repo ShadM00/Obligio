@@ -48,3 +48,14 @@ Still to do before the stores use it: confirm test mode is on for the Obligio pr
 (Clerk dashboard → Settings), sign in once on a device to confirm, then switch the username and
 instructions in App Store Connect and Play Console to this address. After that, change the old
 account's password, because reviewers have seen it.
+
+### 17 December 2026: App Store switched to the review account (1.4.1)
+
+The owner turned on Clerk test mode for the production instance. Clerk's Backend API does not report
+that setting, and signing in to the live app with a code was not done from here, so it rests on the
+owner's word until a reviewer signs in. App Store Connect version 1.4.1 was created with
+`demoAccountName` set to the review address and new review notes: sign in by the hosted page's email
+option, enter the value of the Password field as the one-time code, Plus is granted, and the old
+"subscription has expired" note is gone. The Password field itself (the fixed Clerk test code) is set
+by the owner, not by automation. Then `fastlane ios submit_existing version:1.4.1 build:202611271808`.
+Still to do: the same switch in Play Console's App access, and a new password on the old account.
