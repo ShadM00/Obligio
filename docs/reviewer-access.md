@@ -63,3 +63,4 @@ Still to do: the same switch in Play Console's App access, and a new password on
 displayed). iOS 1.4.1 (202611271808) submitted: waiting for review, manual release, phased (read back).
 17 Dec, later still: the owner switched Play Console's App access to the review account and code.
 Remaining: a new password on the old review account.
+17 Dec, last: the owner changed the old review account's password. The switch is complete.
