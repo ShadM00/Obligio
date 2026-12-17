@@ -59,3 +59,5 @@ option, enter the value of the Password field as the one-time code, Plus is gran
 "subscription has expired" note is gone. The Password field itself (the fixed Clerk test code) is set
 by the owner, not by automation. Then `fastlane ios submit_existing version:1.4.1 build:202611271808`.
 Still to do: the same switch in Play Console's App access, and a new password on the old account.
+17 Dec, later: the owner set the Password field to the Clerk test code (checked by comparison, not
+displayed). iOS 1.4.1 (202611271808) submitted: waiting for review, manual release, phased (read back).
