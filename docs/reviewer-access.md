@@ -61,3 +61,5 @@ by the owner, not by automation. Then `fastlane ios submit_existing version:1.4.
 Still to do: the same switch in Play Console's App access, and a new password on the old account.
 17 Dec, later: the owner set the Password field to the Clerk test code (checked by comparison, not
 displayed). iOS 1.4.1 (202611271808) submitted: waiting for review, manual release, phased (read back).
+17 Dec, later still: the owner switched Play Console's App access to the review account and code.
+Remaining: a new password on the old review account.
