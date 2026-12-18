@@ -171,6 +171,9 @@ platform :ios do
                      "-authenticationKeyIssuerID #{ENV.fetch('ASC_ISSUER_ID')}",
       export_options: {
         signingStyle: 'automatic',
+        # Left at its default (true), Xcode's export reserves the build number through POST /v1/buildUploads
+        # and the upload then fails 409 DUPLICATE; deleting the reservation does not free the number.
+        manageAppVersionAndBuildNumber: false,
       },
     )
 
