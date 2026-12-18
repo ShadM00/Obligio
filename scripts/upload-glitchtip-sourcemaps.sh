@@ -60,7 +60,16 @@ trap 'rm -rf "${stage:?}"' EXIT
 cp "$bundle" "$stage/$name"
 cp "$map" "$stage/$name.map"
 
-# Android and iOS can share a build number, and so a release; GlitchTip answers 500 to creating one twice.
-"$cli" releases new "$release" || echo "release $release may already exist; uploading anyway"
+# Create-or-get (ticket 52), as Krontelli's upload-native-symbols.py does it: the project-scoped endpoint answers
+# 201 whether or not the release exists (an event, the other platform or the symbol upload may have made it) and
+# adds this project to it. Anything other than a 2xx is a real failure. The token reaches curl on stdin, never argv.
+case "$release" in *[\"\\]*) echo "release $release contains a quote or backslash" >&2; exit 1 ;; esac
+gt_status="$(printf 'Authorization: Bearer %s\n' "$SENTRY_AUTH_TOKEN" | curl -sS -H @- -H 'Content-Type: application/json' \
+  -A 'krontelli-ops/1.0' -o "$stage/release.json" -w '%{http_code}' --data "{\"version\":\"$release\"}" \
+  "$SENTRY_URL/api/0/projects/$SENTRY_ORG/$SENTRY_PROJECT/releases/")"
+case "$gt_status" in
+  2??) rm -f "$stage/release.json" ;;
+  *) echo "GlitchTip answered $gt_status creating release $release: $(head -c 300 "$stage/release.json")" >&2; exit 1 ;;
+esac
 "$cli" sourcemaps upload --release "$release" --dist "$dist" --url-prefix 'app:///' "$stage"
 echo "Uploaded source maps for $release (dist $dist) to $SENTRY_URL"
