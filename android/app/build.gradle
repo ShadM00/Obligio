@@ -124,6 +124,9 @@ android {
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 20
         versionName "1.4.2"
+        // GlitchTip release for native crashes and ANRs: the same "<id>@<version>+<code>" the source-map
+        // upload uses. Without it the native SDK sent ANRs with no release at all (ticket 62).
+        manifestPlaceholders += [sentryRelease: "${applicationId}@${versionName}+${versionCode}", sentryDist: "${versionCode}"]
     }
     signingConfigs {
         debug {
