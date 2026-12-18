@@ -1,0 +1,1 @@
+Quitamos de Obligio las herramientas de analítica y de reporte de fallos de Google Firebase. Ahora las estadísticas de uso y los informes de fallos se envían solo a nuestros propios servidores. Mejoras de fiabilidad.

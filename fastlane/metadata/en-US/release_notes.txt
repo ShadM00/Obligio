@@ -1,1 +1,1 @@
-More reliable sign-in, with fewer errors when your session needs to refresh. Usage statistics now also go to our own server, alongside Firebase.
+We've removed Google Firebase from Obligio. Usage statistics and crash reports now go only to our own servers.

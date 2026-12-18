@@ -1,1 +1,1 @@
-Inicio de sesión más fiable, con menos errores cuando tu sesión necesita renovarse. Las estadísticas de uso ahora también llegan a nuestro propio servidor, junto con Firebase.
+Quitamos Google Firebase de Obligio. Las estadísticas de uso y los informes de fallos ahora se envían solo a nuestros propios servidores.

@@ -1,0 +1,1 @@
+We've removed Google's Firebase analytics and crash reporting from Obligio. Usage statistics and crash reports now go only to our own servers. Reliability improvements.
