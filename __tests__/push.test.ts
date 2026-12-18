@@ -66,7 +66,7 @@ describe('push notifications', () => {
     expect(mockInit.mock.calls[0][0]).not.toHaveProperty('consentRequired');
   });
 
-  it('mirrors the Firebase usage events to Krontelli once connected', () => {
+  it('sends the usage events to Krontelli once connected', () => {
     const { push, analytics } = loadWithAnalytics(true);
     push.initPush();
 
@@ -79,7 +79,7 @@ describe('push notifications', () => {
     ]);
   });
 
-  it('sends no events to Krontelli in a debug build, where Firebase does not collect either', () => {
+  it('sends no events to Krontelli in a debug build', () => {
     const { push, analytics } = loadWithAnalytics(false);
     push.initPush();
 

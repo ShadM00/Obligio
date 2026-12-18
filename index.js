@@ -10,11 +10,9 @@ import { ConvexProvider } from 'convex/react';
 import { convexClient } from './src/convexClient';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { ErrorBoundary } from './src/ErrorBoundary';
-import { initAnalytics } from './src/analytics';
 import { initErrors, wrapRoot } from './src/errors';
 import { initPush } from './src/push';
 
-initAnalytics();
 initErrors();
 initPush();
 

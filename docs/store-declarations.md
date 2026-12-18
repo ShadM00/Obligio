@@ -1,5 +1,10 @@
 # Store content declarations
 
+**1.4.2 removes Firebase Analytics and Crashlytics.** See the first section of
+docs/analytics-and-privacy.md for what changes in the forms when it is released; in the table
+below, rows dated "from 2 Oct 2026" stay, now meaning Krontelli and GlitchTip, and Approximate
+location stays for sign-in only.
+
 Draft answers for the Play Console questionnaires, derived from what the code
 actually does rather than from what a template suggests. **Review before
 submitting** — these are declarations made under your developer identity, and

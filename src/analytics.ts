@@ -1,15 +1,4 @@
-import {
-  getAnalytics,
-  logEvent,
-  setAnalyticsCollectionEnabled,
-} from '@react-native-firebase/analytics';
-import {
-  getCrashlytics,
-  log,
-  recordError as recordCrashlyticsError,
-  setCrashlyticsCollectionEnabled,
-} from '@react-native-firebase/crashlytics';
-
+import { reportHandledError } from './errors';
 import { trackKrontelli } from './krontelliEvents';
 
 /**
@@ -19,26 +8,23 @@ import { trackKrontelli } from './krontelliEvents';
  *
  * - `obligation_added`: an obligation was saved, by hand or from a suggestion.
  * - `paywall_viewed`: the Obligio Plus screen was opened, and what opened it.
- * - Crashes and uncaught errors, through Crashlytics.
+ * - Crashes and uncaught errors, to GlitchTip, our own error server (errors.ts).
  *
- * "First launch" is Firebase's own automatic `first_open` event, so it is not
- * logged a second time here. The SDK also sends a few automatic events of its
- * own (session_start, user_engagement, app_update); docs/analytics-and-privacy.md
- * lists them.
- *
- * The two events also go to Krontelli, our own server, with the same name and
- * parameters, so the two can be compared for a release before Firebase
- * Analytics is removed. Krontelli only receives them in release builds (push.ts
- * connects it there), the same builds in which Firebase collects.
+ * The two events go to Krontelli, our own server, and nowhere else. Krontelli
+ * only receives them in release builds (push.ts connects it there). Its own
+ * automatic events (first_open, app_open, app_update, session_start,
+ * push_received, push_opened) cover first launch, so that is not logged a
+ * second time here; docs/analytics-and-privacy.md lists them. Up to 1.4.1 the
+ * events also went to Google Firebase Analytics and crashes to Crashlytics;
+ * Firebase is no longer in the app.
  *
  * Parameters are fixed vocabularies and numbers. Nothing here ever carries an
  * obligation title, a business name, an email, a due date, a document or a user
  * id: the point of keeping the list this short is that the App Privacy and
  * Data Safety answers stay true.
  *
- * Reporting must never break the app, so every call is guarded. A build without
- * the Firebase config file (it is not in the repository) has no default app and
- * each call throws; that is swallowed here and the app runs unobserved.
+ * Reporting must never break the app; both destinations swallow their own
+ * failures.
  */
 
 export type PaywallReason =
@@ -53,26 +39,6 @@ export type PaywallReason =
 
 export type ObligationSource = 'manual' | 'template';
 
-function safely(run: () => unknown): void {
-  try {
-    const result = run();
-    if (result && typeof (result as Promise<unknown>).catch === 'function') {
-      (result as Promise<unknown>).catch(() => undefined);
-    }
-  } catch {
-    // Reporting is best-effort.
-  }
-}
-
-/**
- * Call once at startup. Debug builds never report, so developing and running
- * the test suite do not put noise into the production dashboards.
- */
-export function initAnalytics(): void {
-  safely(() => setAnalyticsCollectionEnabled(getAnalytics(), !__DEV__));
-  safely(() => setCrashlyticsCollectionEnabled(getCrashlytics(), !__DEV__));
-}
-
 export function logObligationAdded(
   source: ObligationSource,
   recurring: boolean,
@@ -84,10 +50,9 @@ export function logPaywallViewed(reason: PaywallReason): void {
   report('paywall_viewed', { reason });
 }
 
-/** One event, to Firebase and to Krontelli, with the same parameters. */
+/** One event, to Krontelli. */
 function report(name: string, params: Record<string, string | number>): void {
   trackKrontelli(name, params);
-  safely(() => logEvent(getAnalytics(), name, params));
 }
 
 /**
@@ -96,10 +61,5 @@ function report(name: string, params: Record<string, string | number>): void {
  * user content.
  */
 export function recordError(error: unknown, where: string): void {
-  safely(() => {
-    const failure = error instanceof Error ? error : new Error(String(error));
-    const crashlytics = getCrashlytics();
-    log(crashlytics, where);
-    recordCrashlyticsError(crashlytics, failure);
-  });
+  reportHandledError(error, where);
 }

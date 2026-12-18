@@ -13,12 +13,11 @@ import {useAppTheme} from './theme';
  * looking at a blank screen with no way forward — and since the app carries no
  * crash reporting, the first anyone would hear of it is a one-star review.
  *
- * It reports to Crashlytics. That used to be deliberately not so, because a
- * crash SDK changes what the App Privacy label and Play Data Safety answers
- * have to say; that decision was made openly when Firebase was added, and the
- * answers are in docs/analytics-and-privacy.md. A render error caught here
- * never reaches Crashlytics' global handler, so without this call the most
- * common kind of JavaScript crash would be invisible.
+ * It reports to GlitchTip, our own error server (errors.ts); the App Privacy
+ * and Play Data Safety answers for that are in docs/analytics-and-privacy.md.
+ * A render error caught here never reaches the global error handler, so
+ * without this call the most common kind of JavaScript crash would be
+ * invisible.
  */
 
 function Fallback({onRetry}: {onRetry: () => void}) {

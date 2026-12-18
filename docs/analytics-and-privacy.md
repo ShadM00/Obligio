@@ -1,5 +1,27 @@
 # Analytics, crash reporting and what they change for privacy
 
+## 1.4.2: Firebase removed
+
+Firebase Analytics and Crashlytics are out of the app: `@react-native-firebase/*`, `firebase.json`,
+`FirebaseApp.configure()` in `AppDelegate.swift`, the Firebase pods and Podfile flags, the
+"Copy Firebase config" and `[RNFB]` build phases, and the Crashlytics Gradle plugin. The two usage
+events (`obligation_added`, `paywall_viewed`) go only to Krontelli, with its automatic `first_open`,
+`app_open`, `app_update`, `session_start`, `push_received` and `push_opened`; crash and handled
+errors (`recordError`, the error boundary) go only to GlitchTip (`src/errors.ts`). Nothing changes in
+when they are sent: release builds only, no consent step. Android keeps `google-services.json` and
+the Google Services plugin, because the Krontelli bare SDK gets the FCM push token through
+`firebase-messaging`; iOS needs no Firebase file. `__tests__/analytics.test.ts` keeps Firebase out.
+
+**Store answers, change when 1.4.2 is released (not before, while a Firebase build is live):** no
+category goes away. App interactions / Product Interaction (Analytics) is now Krontelli; Crash logs,
+Diagnostics / Crash Data stay, now GlitchTip only; Device or other IDs / Device ID stay (Krontelli's
+installation id, no longer Firebase's). Approximate location stays for Clerk's sign-in (account
+management, fraud prevention); drop any **Analytics** purpose on it, which came only from Firebase's
+IP-derived region. `web/privacy.html` is updated in this branch; deploy it with 1.4.2 (`netlify
+deploy --prod --dir=web --no-build`) and set its "Last updated" date then.
+
+The sections below are the history up to 1.4.1.
+
 Added 2 and 4 October 2026: Firebase Analytics and Firebase Crashlytics, in the
 existing `royal-nation-llc` Firebase project, and push notifications (OneSignal until 1.3, Krontelli from 1.4). Nothing below has been submitted to either
 store. **The public privacy policy, Apple's App Privacy label and Google Play's

@@ -5,7 +5,7 @@ import React from 'react';
 import ReactTestRenderer from 'react-test-renderer';
 import { Text } from 'react-native';
 
-import { recordError as recordCrashlyticsError } from '@react-native-firebase/crashlytics';
+import * as Sentry from '@sentry/react-native';
 
 import { ErrorBoundary } from '../src/ErrorBoundary';
 import { locales } from '../src/i18n';
@@ -60,7 +60,8 @@ describe('ErrorBoundary', () => {
     expect(shown).toContain(copy.tryAgain);
   });
 
-  it('reports the render error to Crashlytics, which the global handler never sees', () => {
+  it('reports the render error to GlitchTip, which the global handler never sees', () => {
+    (Sentry.getClient as jest.Mock).mockReturnValue({});
     ReactTestRenderer.act(() => {
       ReactTestRenderer.create(
         <ErrorBoundary>
@@ -68,10 +69,11 @@ describe('ErrorBoundary', () => {
         </ErrorBoundary>,
       );
     });
-    expect(recordCrashlyticsError).toHaveBeenCalledWith(
-      expect.anything(),
+    expect(Sentry.captureException).toHaveBeenCalledWith(
       expect.objectContaining({ message: 'render exploded' }),
+      { tags: { where: 'render' } },
     );
+    (Sentry.getClient as jest.Mock).mockReturnValue(undefined);
   });
 
   it('reassures that nothing was lost, because the data is not on the device', () => {

@@ -7,7 +7,7 @@
 # own consumer rules. Add a rule here only for a class a release build has been
 # seen to lose, and say which.
 
-# Readable native stack traces in Crashlytics.
+# Readable native stack traces in GlitchTip and Play.
 -keepattributes SourceFile,LineNumberTable
 -renamesourcefileattribute SourceFile
 

@@ -1,93 +1,57 @@
-import {
-  getAnalytics,
-  logEvent,
-  setAnalyticsCollectionEnabled,
-} from '@react-native-firebase/analytics';
-import {
-  getCrashlytics,
-  log,
-  recordError as recordCrashlyticsError,
-  setCrashlyticsCollectionEnabled,
-} from '@react-native-firebase/crashlytics';
+import fs from 'fs';
+import path from 'path';
+import * as Sentry from '@sentry/react-native';
 
 import {
-  initAnalytics,
   logObligationAdded,
   logPaywallViewed,
   recordError,
 } from '../src/analytics';
 import { setKrontelliSink } from '../src/krontelliEvents';
 
-beforeEach(() => jest.clearAllMocks());
+const track = jest.fn();
+
+beforeEach(() => {
+  jest.clearAllMocks();
+  setKrontelliSink({ track });
+});
 afterEach(() => setKrontelliSink(null));
 
 describe('what the app reports', () => {
-  it('logs an added obligation with only a source and whether it repeats', () => {
+  it('sends an added obligation to Krontelli with only a source and whether it repeats', () => {
     logObligationAdded('template', true);
     logObligationAdded('manual', false);
 
-    expect(logEvent).toHaveBeenNthCalledWith(
-      1,
-      getAnalytics(),
-      'obligation_added',
-      { source: 'template', recurring: 1 },
-    );
-    expect(logEvent).toHaveBeenNthCalledWith(
-      2,
-      getAnalytics(),
-      'obligation_added',
-      { source: 'manual', recurring: 0 },
-    );
+    expect(track.mock.calls).toEqual([
+      ['obligation_added', { source: 'template', recurring: 1 }],
+      ['obligation_added', { source: 'manual', recurring: 0 }],
+    ]);
   });
 
-  it('logs a paywall view with the reason it opened', () => {
+  it('sends a paywall view with the reason it opened', () => {
     logPaywallViewed('evidence');
 
-    expect(logEvent).toHaveBeenCalledWith(getAnalytics(), 'paywall_viewed', {
-      reason: 'evidence',
-    });
+    expect(track).toHaveBeenCalledWith('paywall_viewed', { reason: 'evidence' });
   });
 
-  it('only ever sends the three events and parameters that are documented', () => {
+  it('only ever sends the two events and parameters that are documented', () => {
     logObligationAdded('manual', true);
     logPaywallViewed('free_limit');
 
-    const sent = (logEvent as jest.Mock).mock.calls.map(([, name, params]) => [
-      name,
-      Object.keys(params).sort(),
-    ]);
-    expect(sent).toEqual([
+    expect(track.mock.calls.map(([name, params]) => [name, Object.keys(params).sort()])).toEqual([
       ['obligation_added', ['recurring', 'source']],
       ['paywall_viewed', ['reason']],
     ]);
   });
-});
 
-describe('the Krontelli mirror', () => {
-  it('sends every Firebase event to Krontelli with the same name and parameters', () => {
-    const track = jest.fn();
-    setKrontelliSink({ track });
-
-    logObligationAdded('template', true);
-    logPaywallViewed('free_limit');
-
-    const firebase = (logEvent as jest.Mock).mock.calls.map(
-      ([, name, params]) => [name, params],
-    );
-    expect(track.mock.calls).toEqual(firebase);
-    expect(track.mock.calls).toEqual([
-      ['obligation_added', { source: 'template', recurring: 1 }],
-      ['paywall_viewed', { reason: 'free_limit' }],
-    ]);
-  });
-
-  it('sends nothing before Krontelli has started', () => {
+  it('sends nothing before Krontelli has started, and never throws', () => {
     // No sink: a debug build, or a release build without a public key.
+    setKrontelliSink(null);
     expect(() => logPaywallViewed('banner')).not.toThrow();
-    expect(logEvent).toHaveBeenCalledTimes(1);
+    expect(track).not.toHaveBeenCalled();
   });
 
-  it('still reports to Firebase when Krontelli throws', () => {
+  it('never lets a Krontelli failure reach the app', () => {
     setKrontelliSink({
       track: () => {
         throw new Error('sdk failure');
@@ -95,67 +59,48 @@ describe('the Krontelli mirror', () => {
     });
 
     expect(() => logPaywallViewed('settings')).not.toThrow();
-    expect(logEvent).toHaveBeenCalledWith(getAnalytics(), 'paywall_viewed', {
-      reason: 'settings',
-    });
-  });
-});
-
-describe('collection', () => {
-  it('is off in debug builds so development never reaches production dashboards', () => {
-    // Jest runs with __DEV__ true, as a debug build does.
-    initAnalytics();
-
-    expect(setAnalyticsCollectionEnabled).toHaveBeenCalledWith(
-      getAnalytics(),
-      false,
-    );
-    expect(setCrashlyticsCollectionEnabled).toHaveBeenCalledWith(
-      getCrashlytics(),
-      false,
-    );
   });
 });
 
 describe('crash reporting', () => {
-  it('records a caught error with a fixed label', () => {
+  it('records a caught error in GlitchTip with a fixed label', () => {
+    (Sentry.getClient as jest.Mock).mockReturnValueOnce({});
     const error = new Error('boom');
     recordError(error, 'render');
 
-    expect(log).toHaveBeenCalledWith(getCrashlytics(), 'render');
-    expect(recordCrashlyticsError).toHaveBeenCalledWith(
-      getCrashlytics(),
-      error,
-    );
+    expect(Sentry.captureException).toHaveBeenCalledWith(error, { tags: { where: 'render' } });
   });
 
-  it('wraps a thrown non-error so Crashlytics still gets an Error', () => {
+  it('wraps a thrown non-error so GlitchTip still gets an Error', () => {
+    (Sentry.getClient as jest.Mock).mockReturnValueOnce({});
     recordError('plain string', 'render');
 
-    expect(recordCrashlyticsError).toHaveBeenCalledWith(
-      getCrashlytics(),
-      expect.any(Error),
-    );
+    expect(Sentry.captureException).toHaveBeenCalledWith(expect.any(Error), { tags: { where: 'render' } });
+  });
+
+  it('does nothing when GlitchTip was not set up (debug builds, no DSN)', () => {
+    expect(() => recordError(new Error('boom'), 'render')).not.toThrow();
+    expect(Sentry.captureException).not.toHaveBeenCalled();
   });
 });
 
-describe('when Firebase is not configured', () => {
-  // A build without GoogleService-Info.plist / google-services.json has no
-  // default app, so every Firebase call throws or rejects. The app must not.
-  it('never lets a synchronous failure escape', () => {
-    (getAnalytics as jest.Mock).mockImplementationOnce(() => {
-      throw new Error("No Firebase App '[DEFAULT]' has been created");
-    });
+describe('no Firebase (1.4.2)', () => {
+  const root = path.join(__dirname, '..');
+  const read = (file: string) => fs.readFileSync(path.join(root, file), 'utf8');
 
-    expect(() => logPaywallViewed('banner')).not.toThrow();
+  it('has no Firebase Analytics or Crashlytics SDK left', () => {
+    const pkg = JSON.parse(read('package.json'));
+    const deps = Object.keys({ ...pkg.dependencies, ...pkg.devDependencies });
+    expect(deps.filter(d => d.includes('firebase'))).toEqual([]);
+    expect(fs.existsSync(path.join(root, 'firebase.json'))).toBe(false);
+    expect(read('ios/ComplianceCalendar/AppDelegate.swift')).not.toMatch(/Firebase/);
+    expect(read('ios/Podfile')).not.toMatch(/Firebase|RNFirebase/);
+    expect(read('ios/ComplianceCalendar.xcodeproj/project.pbxproj')).not.toMatch(/Firebase|RNFB|Crashlytics/);
+    expect(read('android/build.gradle')).not.toMatch(/crashlytics/);
+    expect(read('android/app/build.gradle')).not.toMatch(/crashlytics/);
   });
 
-  it('never lets a rejected promise become an unhandled rejection', async () => {
-    (logEvent as jest.Mock).mockImplementationOnce(() =>
-      Promise.reject(new Error('no default app')),
-    );
-
-    expect(() => logObligationAdded('manual', false)).not.toThrow();
-    await Promise.resolve();
+  it('keeps the Google Services plugin on Android, for FCM push tokens', () => {
+    expect(read('android/app/build.gradle')).toMatch(/apply plugin: "com.google.gms.google-services"/);
   });
 });

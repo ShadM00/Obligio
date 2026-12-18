@@ -4,8 +4,8 @@ import * as Sentry from '@sentry/react-native';
 import { GLITCHTIP_DSN } from './config';
 
 /**
- * Crash and error reports to GlitchTip, our own error server, alongside
- * Crashlytics.
+ * Crash and error reports to GlitchTip, our own error server, and nowhere
+ * else (Crashlytics left in 1.4.2).
  *
  * Same rule as analytics: no obligation title, business name, email or date
  * leaves the device. No breadcrumbs, because they record what was tapped and what

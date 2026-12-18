@@ -71,7 +71,7 @@ rescue => e
 end
 
 # Upload the R8 mapping inside the AAB just built to GlitchTip, so native Android stack traces read properly
-# (R8 has been on since 1.4.1). Play and Crashlytics read the mapping themselves. Non-fatal, like the other uploads.
+# (R8 has been on since 1.4.1). Play reads the mapping itself. Non-fatal, like the other uploads.
 # The release is the one the app reports: com.obligio.app@<versionName>+<versionCode>.
 def upload_glitchtip_mapping!
   krontelli = File.expand_path('~/Dev/Krontelli')

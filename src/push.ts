@@ -8,12 +8,11 @@ import { setKrontelliSink } from './krontelliEvents';
 /**
  * Push notifications and usage events, through Krontelli, our own server.
  *
- * Krontelli also receives the app's two usage events (analytics.ts mirrors
- * every Firebase Analytics event here, with the same parameters) and its own
- * automatic app-open and session events (first_open, app_open, app_update,
- * session_start, push_received, push_opened), the same kind Firebase already
- * collects on its own. No consent step: the app has no analytics opt-out and
- * Firebase collects in every release build too.
+ * Krontelli also receives the app's two usage events (analytics.ts) and its
+ * own automatic app-open and session events (first_open, app_open,
+ * app_update, session_start, push_received, push_opened), the same kind
+ * Firebase Analytics collected up to 1.4.1. No consent step: the app has no
+ * analytics opt-out, and the privacy policy says so.
  *
  * It deliberately does four things it could have done and doesn't:
  *
@@ -26,7 +25,7 @@ import { setKrontelliSink } from './krontelliEvents';
  *   Clerk account or any email. Pushes can be sent to everyone or to segments
  *   of devices, not to a named person.
  * - It sends no user content: event parameters are the fixed words and
- *   numbers analytics.ts sends to Firebase, never a title, name, email or date.
+ *   numbers analytics.ts defines, never a title, name, email or date.
  * - It does nothing in debug builds, so a developer's simulator or phone never
  *   joins the production audience.
  *

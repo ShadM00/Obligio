@@ -4,14 +4,14 @@ apply plugin: "org.jetbrains.kotlin.plugin.compose"
 apply plugin: "com.facebook.react"
 
 // google-services.json is not in the repository (docs/analytics-and-privacy.md),
-// and the Google Services plugin fails the build when it is missing. Without
-// it the app builds with Firebase off. The screenshot variant gets a different
-// applicationId that the file does not list, and never reports anything.
+// and the Google Services plugin fails the build when it is missing. It is only
+// for FCM push tokens (Krontelli); without it the app builds with Android push
+// off. The screenshot variant gets a different applicationId that the file does
+// not list, and never reports anything.
 def firebaseConfigured = file("google-services.json").exists() &&
         providers.gradleProperty("obligioScreenshots").orNull != "true"
 if (firebaseConfigured) {
     apply plugin: "com.google.gms.google-services"
-    apply plugin: "com.google.firebase.crashlytics"
 }
 
 /**
@@ -70,7 +70,7 @@ react {
 /**
  * R8 shrinks and obfuscates release bytecode (Play flags DEX optimisation
  * below 25% otherwise). The mapping file ships inside the .aab for Play, and
- * the Crashlytics plugin uploads it. Resource shrinking stays off: release JS
+ * the release lane uploads it to GlitchTip. Resource shrinking stays off: release JS
  * images live in res/drawable-* and are looked up by name at run time.
  */
 def enableProguardInReleaseBuilds = true
@@ -122,8 +122,8 @@ android {
     applicationId "com.obligio.app"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 19
-        versionName "1.4.1"
+        versionCode 20
+        versionName "1.4.2"
     }
     signingConfigs {
         debug {

@@ -97,7 +97,8 @@ fastlane/.env.*
 # Local Netlify folder
 .netlify
 
-# Firebase client configuration for the shared "royal-nation-llc" project.
+# Firebase client configuration for the shared "royal-nation-llc" project (Android only
+# since 1.4.2, for FCM push tokens).
 # They are not private keys, but this repository is public and the project
 # serves many apps, so the project-level API key stays out of it. Regenerate
 # with the commands in docs/analytics-and-privacy.md. Builds without them
