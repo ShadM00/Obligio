@@ -78,6 +78,35 @@ Notes on the ones people usually get wrong:
 - **Nothing is shared**, in Play's sense of transfer to a third party for
   their own use. Processors acting on your behalf are not "sharing".
 
+## Privacy forms for 1.4.2 (Firebase removed), checked against the code on 18 Dec 2026
+
+File these when 1.4.2 is the live build. Tracking: **None** (no IDFA, no ad SDK, Android advertising ID not
+collected). Krontelli is not linked to the account (the app never calls its `login`; it only reports the push
+token and installation id), GlitchTip sets no user, and both are our own servers, so nothing is shared.
+
+**Apple — App Privacy** (rows that change or come from analytics; Contact Info, User ID, user content and
+purchases are unchanged):
+
+| Data type | Collected | Linked | Tracking | Purposes |
+| --- | --- | --- | --- | --- |
+| Usage Data → Product Interaction | Yes | No | No | Analytics (Krontelli events) |
+| Diagnostics → Crash Data | Yes | No | No | App Functionality, Analytics (GlitchTip) |
+| Diagnostics → Other Diagnostic Data | Yes | No | No | App Functionality |
+| Diagnostics → Performance Data | **No: remove** | | | Firebase only; GlitchTip runs with `tracesSampleRate: 0` |
+| Identifiers → Device ID | Yes | Yes | No | App Functionality, Analytics (Clerk's `x-native-device-id`, Krontelli installation id) |
+| Location → Coarse Location | Yes | Yes | No | **App Functionality only**: drop Analytics; Clerk derives it from the sign-in IP |
+
+**Google Play — Data safety** (the table above, with these changes):
+
+| Data type | Change |
+| --- | --- |
+| Location → Approximate location | stays, purposes **Account management, Fraud prevention/security** only; drop Analytics |
+| Device or other IDs | stays: Account management, App functionality, Fraud prevention/security, Analytics |
+| App interactions, Crash logs, Diagnostics | stay as listed (Krontelli and GlitchTip instead of Firebase) |
+| Financial info → Purchase history | stays: App functionality, Analytics (RevenueCat) |
+
+Nothing else on either form changes.
+
 ## Content rating
 
 Answer the IARC questionnaire as no objectionable content in every category:
